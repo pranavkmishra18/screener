@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-05T13:57:12Z",
+  "updated_utc": "2026-12-05T21:41:49Z",
   "period": "5y",
   "min_fall": 25,
   "min_score": 55,
-  "total_scanned": 322,
+  "total_scanned": 316,
   "indexes": {
     "US": [
       {
@@ -139,7 +139,7 @@
         "mos": 15,
         "basis": "A+E+F",
         "basis_rank": 3,
-        "why_down": "Guidance Cut Reset",
+        "why_down": "Sector Valuation Reset",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -225,7 +225,7 @@
         "mos": 16,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Guidance Cut Reset",
+        "why_down": "Analyst Rating Reset",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -433,7 +433,7 @@
         "mos": 11,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Sector Valuation Reset",
+        "why_down": "Mgmt / Restructuring",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -849,7 +849,7 @@
         "mos": 7,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Supply / Ops Hitch",
+        "why_down": "Mgmt / Restructuring",
         "qualifies": true,
         "qualifies_tier2": false
       },
