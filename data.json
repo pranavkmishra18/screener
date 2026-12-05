@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-05T04:35:24Z",
+  "updated_utc": "2026-12-05T13:57:12Z",
   "period": "5y",
   "min_fall": 25,
   "min_score": 55,
-  "total_scanned": 321,
+  "total_scanned": 322,
   "indexes": {
     "US": [
       {
@@ -14,8 +14,8 @@
       },
       {
         "name": "Dow Jones",
-        "price": 50760.8,
-        "change": -14.14,
+        "price": 50760.79,
+        "change": -14.15,
         "pct_change": -0.03
       },
       {
@@ -109,7 +109,7 @@
         "price": 57.98,
         "ath": 133.91,
         "fall": 56.7,
-        "pe": 17.3,
+        "pe": 16.8,
         "fpe": 15.4,
         "roe": 0.5346,
         "flags": [
@@ -135,8 +135,8 @@
         "possible": 18,
         "score": 94.4,
         "upside_peak": 131.0,
-        "upside": 62.2,
-        "mos": 12,
+        "upside": 63.4,
+        "mos": 15,
         "basis": "A+E+F",
         "basis_rank": 3,
         "why_down": "Guidance Cut Reset",
@@ -195,7 +195,7 @@
         "price": 727.08,
         "ath": 1154.29,
         "fall": 37.0,
-        "pe": 10.2,
+        "pe": 9.8,
         "fpe": 3.6,
         "roe": 0.8826,
         "flags": [
@@ -238,7 +238,7 @@
         "price": 31.66,
         "ath": 42.3,
         "fall": 25.2,
-        "pe": 13.2,
+        "pe": 13.3,
         "fpe": 10.8,
         "roe": 0.1878,
         "flags": [
@@ -281,7 +281,7 @@
         "price": 41.96,
         "ath": 112.7,
         "fall": 62.8,
-        "pe": 14.4,
+        "pe": 14.3,
         "fpe": 10.5,
         "roe": null,
         "flags": [
@@ -322,7 +322,7 @@
         "price": 150.5,
         "ath": 231.57,
         "fall": 35.0,
-        "pe": 16.0,
+        "pe": 16.3,
         "fpe": 12.3,
         "roe": null,
         "flags": [
@@ -362,7 +362,7 @@
         "price": 138.81,
         "ath": 228.38,
         "fall": 39.2,
-        "pe": 16.2,
+        "pe": 14.9,
         "fpe": 8.4,
         "roe": 1.1736,
         "flags": [
@@ -404,7 +404,7 @@
         "price": 321.6,
         "ath": 723.0,
         "fall": 55.5,
-        "pe": 27.3,
+        "pe": 25.5,
         "fpe": 13.0,
         "roe": 0.4337,
         "flags": [
@@ -849,7 +849,7 @@
         "mos": 7,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Guidance Cut Reset",
+        "why_down": "Supply / Ops Hitch",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -947,7 +947,7 @@
         "price": 222.13,
         "ath": 334.2,
         "fall": 33.5,
-        "pe": 5.7,
+        "pe": 5.6,
         "fpe": 5.4,
         "roe": 0.1214,
         "flags": [
@@ -1069,7 +1069,7 @@
         "sector": "Consumer Cyclical",
         "region": "INDIA",
         "currency": "INR",
-        "price": 411.35,
+        "price": 411.05,
         "ath": 555.7,
         "fall": 26.0,
         "pe": 14.9,
@@ -1094,8 +1094,8 @@
         "points": 14,
         "possible": 18,
         "score": 77.8,
-        "upside_peak": 35.1,
-        "upside": 30.4,
+        "upside_peak": 35.2,
+        "upside": 30.5,
         "mos": 8,
         "basis": "A+E",
         "basis_rank": 2,
@@ -1112,7 +1112,7 @@
         "price": 444.5,
         "ath": 1038.75,
         "fall": 57.2,
-        "pe": 26.9,
+        "pe": 27.1,
         "fpe": 19.8,
         "roe": 0.2882,
         "flags": [
@@ -1152,7 +1152,7 @@
         "price": 2368.0,
         "ath": 3376.85,
         "fall": 29.9,
-        "pe": 22.7,
+        "pe": 22.6,
         "fpe": 18.4,
         "roe": 0.1961,
         "flags": [
