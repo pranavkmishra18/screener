@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-06T11:13:40Z",
+  "updated_utc": "2026-12-06T19:26:54Z",
   "period": "5y",
   "min_fall": 25,
   "min_score": 55,
-  "total_scanned": 327,
+  "total_scanned": 335,
   "indexes": {
     "US": [
       {
@@ -225,7 +225,7 @@
         "mos": 16,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Mgmt / Restructuring",
+        "why_down": "Analyst Rating Reset",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -433,7 +433,7 @@
         "mos": 11,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Mgmt / Restructuring",
+        "why_down": "Guidance Cut Reset",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -800,11 +800,12 @@
           "CR",
           "DBT",
           "NDE",
-          "ICV"
+          "ICV",
+          "SHR"
         ],
-        "points": 14,
-        "possible": 17,
-        "score": 82.4,
+        "points": 15,
+        "possible": 18,
+        "score": 83.3,
         "upside_peak": 40.5,
         "upside": 27.5,
         "mos": 8,
