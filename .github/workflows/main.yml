@@ -8,9 +8,8 @@ on:
     branches: [ main ]
     paths:
       - 'screener.py'
+      - 'fetch_smart_money.py'
       - '.github/workflows/main.yml'
-      - name: Run Smart Money Tracker
-  run: python fetch_smart_money.py || true
 
 permissions:
   contents: write
@@ -34,7 +33,10 @@ jobs:
       - name: Run screener and generate data.json
         run: python screener.py --json data.json --fresh --workers 10
 
-      - name: Commit and push updated data.json
+      - name: Run Smart Money Tracker
+        run: python fetch_smart_money.py || true
+
+      - name: Commit and push updated data
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
