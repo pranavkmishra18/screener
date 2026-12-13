@@ -1,373 +1,536 @@
-import json
-import time
-import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
-from collections import defaultdict
-import requests
-import yfinance as yf
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Deep-Value Stock Screener</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --green: #10b981;
+      --red: #ef4444;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, monospace;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px;
+      line-height: 1.5;
+    }
+    .container { max-width: 1380px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
+    .meta-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .pulse {
+      width: 8px; height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      display: inline-block;
+      box-shadow: 0 0 8px var(--green);
+    }
+    .indexes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .idx-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .idx-region { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .idx-name { font-size: 0.9rem; font-weight: 600; margin: 2px 0 6px; }
+    .idx-price { font-size: 1.05rem; font-weight: 700; }
+    .idx-chg { font-size: 0.8rem; font-weight: 600; margin-left: 6px; }
+    .pos { color: var(--green); }
+    .neg { color: var(--red); }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tab-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: 0.15s;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .tab-btn.smart-tab { border-color: rgba(16, 185, 129, 0.45); color: #34d399; }
+    .tab-btn.smart-tab.active, .tab-btn.smart-tab:hover { background: var(--green); color: #052e16; border-color: var(--green); }
+    .search-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      min-width: 250px;
+    }
+    .region-block { margin-bottom: 32px; }
+    .region-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #e5e7eb;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #161f33;
+      color: var(--muted);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(59, 130, 246, 0.06); }
+    .ticker-badge { font-weight: 700; color: #60a5fa; text-decoration: none; }
+    .ticker-badge:hover { text-decoration: underline; }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .pill-score, .pill-bull { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+    .pill-bear { background: rgba(239, 68, 68, 0.15); color: #f87171; }
+    .pill-neutral { background: rgba(156, 163, 175, 0.15); color: #d1d5db; }
+    .pill-basis-3 { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
+    .pill-basis-2 { background: rgba(245, 158, 11, 0.15); color: #fcd34d; }
+    .pill-basis-1 { background: rgba(156, 163, 175, 0.15); color: #d1d5db; }
+    .why-tag { color: #d1d5db; font-size: 0.82rem; }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .fund-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 16px;
+    }
+    .fund-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .fund-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+    .fund-name { font-weight: 700; font-size: 0.95rem; color: #f9fafb; }
+    .fund-meta { font-size: 0.75rem; color: var(--muted); }
+    .move-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      padding: 4px 0;
+      gap: 8px;
+    }
+    .move-issuer { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 58%; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Global Deep-Value & Smart Money Screener</h1>
+        <p style="font-size:0.82rem; color:var(--muted); margin-top:4px;">
+          Deep-Value Fundamentals + Institutional Flows, Billionaire 13Fs & Sector Rotation
+        </p>
+      </div>
+      <div class="meta-bar">
+        <span class="pulse"></span>
+        <span id="last-updated">Loading data...</span>
+        <button class="tab-btn" onclick="loadAll()">Refresh Now</button>
+      </div>
+    </header>
 
-# REQUIRED BY SEC EDGAR: Use your own name/email
-SEC_HEADERS = {
-    "User-Agent": "GlobalScreenerBot your-email@example.com",
-    "Accept-Encoding": "gzip, deflate",
-}
+    <div id="indexes-container" class="indexes-grid"></div>
 
-# Top 10 US Funds & Billionaires (Name, Type, SEC CIK)
-US_GIANTS = [
-    ("Warren Buffett (Berkshire)", "Billionaire", "0001067983"),
-    ("BlackRock", "Top Fund", "0001364742"),
-    ("Vanguard Group", "Top Fund", "0000102909"),
-    ("State Street", "Top Fund", "0000093751"),
-    ("Ray Dalio (Bridgewater)", "Hedge Fund", "0001350694"),
-    ("Ken Griffin (Citadel)", "Hedge Fund", "0001423053"),
-    ("Bill Ackman (Pershing Sq)", "Billionaire", "0001336528"),
-    ("Stanley Druckenmiller", "Billionaire", "0001536411"),
-    ("Michael Burry (Scion)", "Billionaire", "0001649339"),
-    ("David Tepper (Appaloosa)", "Billionaire", "0001656456"),
-]
+    <div class="controls">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="setView('ALL', this)">All Regions</button>
+        <button class="tab-btn" onclick="setView('US', this)">US</button>
+        <button class="tab-btn" onclick="setView('EUROPE', this)">Europe</button>
+        <button class="tab-btn" onclick="setView('INDIA', this)">India</button>
+        <button class="tab-btn smart-tab" onclick="setView('SMART_MONEY', this)">Smart Money & Sectors</button>
+      </div>
+      <input
+        type="text"
+        id="search-input"
+        class="search-box"
+        placeholder="Filter by ticker, fund, sector..."
+        oninput="renderActiveView()"
+      />
+    </div>
 
-US_SECTORS = {
-    "XLK": "Technology", "XLF": "Financials", "XLV": "Healthcare",
-    "XLE": "Energy", "XLI": "Industrials", "XLY": "Consumer Disc.",
-    "XLP": "Consumer Staples", "XLU": "Utilities", "XLRE": "Real Estate",
-    "XLB": "Materials", "XLC": "Comm. Services",
-}
+    <div id="tables-container"></div>
+  </div>
 
-INDIA_SECTORS = {
-    "^NSEBANK": "Banking", "^CNXIT": "IT", "^CNXPHARMA": "Pharma",
-    "^CNXAUTO": "Auto", "^CNXFMCG": "FMCG", "^CNXMETAL": "Metals",
-    "^CNXENERGY": "Energy", "^CNXREALTY": "Realty", "^CNXINFRA": "Infra",
-}
+  <script>
+    let rawData = null;
+    let smartData = null;
+    let currentView = 'ALL';
 
-INDIA_WATCHLIST_KEYWORDS = [
-    "SBI", "HDFC", "ICICI", "NIPPON", "KOTAK", "AXIS", "UTI", "ADITYA BIRLA",
-    "MIRAE", "QUANT", "DSP", "TATA MUTUAL", "GOLDMAN", "MORGAN STANLEY",
-    "BLACKROCK", "VANGUARD", "CITIGROUP", "BOFA", "SOCIETE GENERALE",
-    "JHUNJHUNWALA", "KACHOLIA", "VIJAY KEDIA", "MUKUL AGRAWAL",
-    "DOLLY KHANNA", "RADHAKISHAN DAMANI", "SUNIL SINGHANIA", "ABAKKUS"
-]
-
-
-# ---------------------------------------------------------
-# 1. SECTOR WIND (CAPITAL ROTATION VIA YFINANCE)
-# ---------------------------------------------------------
-def get_sector_wind(sector_map, benchmark_ticker):
-    results = []
-    tickers = list(sector_map.keys()) + [benchmark_ticker]
-    try:
-        df = yf.download(tickers, period="4mo", interval="1d", progress=False, auto_adjust=True)
-        close = df["Close"] if "Close" in df else df
-        bench = close[benchmark_ticker].dropna()
-        bench_1m = ((bench.iloc[-1] / bench.iloc[-22]) - 1) * 100 if len(bench) >= 22 else 0
-        bench_3m = ((bench.iloc[-1] / bench.iloc[-64]) - 1) * 100 if len(bench) >= 64 else 0
-
-        for sym, name in sector_map.items():
-            if sym not in close:
-                continue
-            s = close[sym].dropna()
-            if len(s) < 22:
-                continue
-            ret_1m = ((s.iloc[-1] / s.iloc[-22]) - 1) * 100
-            ret_3m = ((s.iloc[-1] / s.iloc[-64]) - 1) * 100 if len(s) >= 64 else ret_1m
-            rel_1m = ret_1m - bench_1m
-
-            if ret_1m > 2 and rel_1m > 0.5:
-                stance = "BULLISH"
-            elif ret_1m < -2 and rel_1m < -0.5:
-                stance = "BEARISH"
-            else:
-                stance = "NEUTRAL"
-
-            results.append({
-                "symbol": sym,
-                "sector": name,
-                "ret_1m": round(float(ret_1m), 2),
-                "ret_3m": round(float(ret_3m), 2),
-                "rel_vs_bench": round(float(rel_1m), 2),
-                "stance": stance,
-            })
-        results.sort(key=lambda x: x["rel_vs_bench"], reverse=True)
-    except Exception as e:
-        print(f"Sector fetch error ({benchmark_ticker}): {e}")
-    return results
-
-
-# ---------------------------------------------------------
-# 2. USA SEC EDGAR 13F TRACKER
-# ---------------------------------------------------------
-def fetch_13f_holdings(cik, accession):
-    acc_no_dash = accession.replace("-", "")
-    cik_int = str(int(cik))
-    idx_url = f"https://www.sec.gov/Archives/edgar/data/{cik_int}/{acc_no_dash}/index.json"
-    time.sleep(0.15)
-    r = requests.get(idx_url, headers=SEC_HEADERS, timeout=20)
-    if r.status_code != 200:
-        return {}
-
-    items = r.json().get("directory", {}).get("item", [])
-    xml_file = None
-    for it in items:
-        name = it.get("name", "").lower()
-        if name.endswith(".xml") and "primary" not in name and "xsl" not in name:
-            xml_file = it["name"]
-            break
-    if not xml_file:
-        return {}
-
-    xml_url = f"https://www.sec.gov/Archives/edgar/data/{cik_int}/{acc_no_dash}/{xml_file}"
-    time.sleep(0.15)
-    xr = requests.get(xml_url, headers=SEC_HEADERS, timeout=30)
-    if xr.status_code != 200:
-        return {}
-
-    holdings = defaultdict(lambda: {"name": "", "value_k": 0.0, "shares": 0})
-    try:
-        root = ET.fromstring(xr.content)
-        for elem in root.iter():
-            if elem.tag.endswith("infoTable"):
-                issuer, cusip, val, shrs, put_call = "", "", 0.0, 0, ""
-                for child in elem:
-                    tag = child.tag.split("}")[-1]
-                    if tag == "nameOfIssuer":
-                        issuer = (child.text or "").strip().upper()
-                    elif tag == "cusip":
-                        cusip = (child.text or "").strip().upper()
-                    elif tag == "value":
-                        val = float(child.text or 0)
-                    elif tag == "putCall":
-                        put_call = (child.text or "").strip().upper()
-                    elif tag == "shrsOrPrnAmt":
-                        for sub in child:
-                            if sub.tag.endswith("sshPrnamt"):
-                                shrs = int(float(sub.text or 0))
-                # Skip options (PUT/CALL) to keep pure equity buys/sells clean
-                if put_call or not cusip:
-                    continue
-                # SEC changed 13F value reporting from $thousands to exact $ in 2023; normalize to $M
-                holdings[cusip]["name"] = issuer
-                holdings[cusip]["value_k"] += val
-                holdings[cusip]["shares"] += shrs
-    except Exception as e:
-        print(f"XML parse error for CIK {cik}: {e}")
-    return holdings
-
-
-def get_us_smart_money():
-    funds_output = []
-    consensus_buy = defaultdict(lambda: {"name": "", "count": 0, "funds": [], "net_val_m": 0.0})
-    consensus_sell = defaultdict(lambda: {"name": "", "count": 0, "funds": [], "net_val_m": 0.0})
-
-    for fund_name, category, cik in US_GIANTS:
-        try:
-            sub_url = f"https://data.sec.gov/submissions/CIK{cik}.json"
-            time.sleep(0.15)
-            res = requests.get(sub_url, headers=SEC_HEADERS, timeout=20)
-            if res.status_code != 200:
-                continue
-            recent = res.json()["filings"]["recent"]
-            filings = [
-                (recent["accessionNumber"][i], recent["filingDate"][i])
-                for i, f in enumerate(recent["form"])
-                if f == "13F-HR"
-            ]
-            if len(filings) < 2:
-                continue
-
-            curr_acc, curr_date = filings[0]
-            prev_acc, _ = filings[1]
-
-            curr = fetch_13f_holdings(cik, curr_acc)
-            prev = fetch_13f_holdings(cik, prev_acc)
-            if not curr or not prev:
-                continue
-
-            # Detect whether values are in exact dollars or thousands (median check)
-            sample_vals = [v["value_k"] for v in curr.values() if v["value_k"] > 0]
-            is_dollars = (sum(sample_vals) / max(len(sample_vals), 1)) > 5_000_000
-            divisor = 1_000_000.0 if is_dollars else 1_000.0
-
-            buys, sells = [], []
-            all_cusips = set(curr.keys()) | set(prev.keys())
-
-            for c in all_cusips:
-                c_sh = curr[c]["shares"] if c in curr else 0
-                p_sh = prev[c]["shares"] if c in prev else 0
-                c_val_m = (curr[c]["value_k"] / divisor) if c in curr else 0.0
-                p_val_m = (prev[c]["value_k"] / divisor) if c in prev else 0.0
-                issuer = curr[c]["name"] if c in curr else prev[c]["name"]
-
-                diff_sh = c_sh - p_sh
-                diff_val_m = c_val_m - p_val_m
-
-                if p_sh == 0 and c_sh > 0 and c_val_m >= 5:
-                    action = "NEW BUY"
-                    pct_chg = 100.0
-                elif c_sh == 0 and p_sh > 0 and p_val_m >= 5:
-                    action = "EXITED"
-                    pct_chg = -100.0
-                elif p_sh > 0:
-                    pct_chg = ((c_sh - p_sh) / p_sh) * 100
-                    if pct_chg >= 10 and diff_val_m >= 5:
-                        action = "ADDED"
-                    elif pct_chg <= -10 and diff_val_m <= -5:
-                        action = "REDUCED"
-                    else:
-                        continue
-                else:
-                    continue
-
-                entry = {
-                    "issuer": issuer,
-                    "action": action,
-                    "pct_change": round(pct_chg, 1),
-                    "val_change_m": round(diff_val_m, 1),
-                    "curr_val_m": round(c_val_m, 1),
-                }
-
-                if diff_sh > 0:
-                    buys.append(entry)
-                    consensus_buy[c]["name"] = issuer
-                    consensus_buy[c]["count"] += 1
-                    consensus_buy[c]["funds"].append(fund_name.split(" (")[0])
-                    consensus_buy[c]["net_val_m"] += diff_val_m
-                else:
-                    sells.append(entry)
-                    consensus_sell[c]["name"] = issuer
-                    consensus_sell[c]["count"] += 1
-                    consensus_sell[c]["funds"].append(fund_name.split(" (")[0])
-                    consensus_sell[c]["net_val_m"] += abs(diff_val_m)
-
-            buys.sort(key=lambda x: x["val_change_m"], reverse=True)
-            sells.sort(key=lambda x: x["val_change_m"])
-
-            funds_output.append({
-                "fund": fund_name,
-                "category": category,
-                "filing_date": curr_date,
-                "top_buys": buys[:5],
-                "top_sells": sells[:5],
-            })
-        except Exception as e:
-            print(f"Error processing {fund_name}: {e}")
-
-    top_consensus_buys = sorted(
-        [
-            {
-                "issuer": v["name"],
-                "fund_count": v["count"],
-                "funds": v["funds"],
-                "total_added_m": round(v["net_val_m"], 1),
-            }
-            for v in consensus_buy.values() if v["count"] >= 2
-        ],
-        key=lambda x: (x["fund_count"], x["total_added_m"]),
-        reverse=True,
-    )[:15]
-
-    top_consensus_sells = sorted(
-        [
-            {
-                "issuer": v["name"],
-                "fund_count": v["count"],
-                "funds": v["funds"],
-                "total_sold_m": round(v["net_val_m"], 1),
-            }
-            for v in consensus_sell.values() if v["count"] >= 2
-        ],
-        key=lambda x: (x["fund_count"], x["total_sold_m"]),
-        reverse=True,
-    )[:15]
-
-    return {
-        "funds": funds_output,
-        "consensus_buys": top_consensus_buys,
-        "consensus_sells": top_consensus_sells,
+    async function loadAll() {
+      await Promise.all([loadScreenerData(), loadSmartMoneyData()]);
+      renderActiveView();
     }
 
-
-# ---------------------------------------------------------
-# 3. INDIA SMART MONEY (NSE FII/DII & BULK/BLOCK DEALS)
-# ---------------------------------------------------------
-def get_india_smart_money():
-    output = {"fii_dii": [], "large_deals": [], "status": "ok"}
-    session = requests.Session()
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-        "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "en-US,en;q=0.9",
-        "Referer": "https://www.nseindia.com/",
-    }
-    try:
-        # Step 1: Prime cookies
-        session.get("https://www.nseindia.com", headers=headers, timeout=15)
-        time.sleep(1)
-
-        # Step 2: FII / DII Daily Activity
-        r_fii = session.get("https://www.nseindia.com/api/fiidiiTradeReact", headers=headers, timeout=15)
-        if r_fii.status_code == 200:
-            for row in r_fii.json():
-                output["fii_dii"].append({
-                    "category": row.get("category", ""),
-                    "date": row.get("date", ""),
-                    "buy_cr": float(row.get("buyValue", 0)),
-                    "sell_cr": float(row.get("sellValue", 0)),
-                    "net_cr": float(row.get("netValue", 0)),
-                })
-
-        # Step 3: Large Deals (Bulk & Block)
-        r_deals = session.get("https://www.nseindia.com/api/snapshot-capital-market-largedeal", headers=headers, timeout=15)
-        if r_deals.status_code == 200:
-            data = r_deals.json()
-            raw_deals = data.get("BULK_DEALS_DATA", []) + data.get("BLOCK_DEALS_DATA", [])
-            parsed = []
-            for d in raw_deals:
-                client = str(d.get("clientName", "")).upper()
-                qty = float(d.get("qty", 0) or 0)
-                price = float(d.get("watp", 0) or 0)
-                val_cr = (qty * price) / 1e7
-                is_whale = any(k in client for k in INDIA_WATCHLIST_KEYWORDS)
-                parsed.append({
-                    "date": d.get("date", ""),
-                    "symbol": d.get("symbol", ""),
-                    "client": client.title(),
-                    "action": str(d.get("buySell", "")).upper(),
-                    "price": round(price, 2),
-                    "val_cr": round(val_cr, 2),
-                    "is_whale": is_whale,
-                })
-            # Prioritize whales & largest deals by value
-            parsed.sort(key=lambda x: (x["is_whale"], x["val_cr"]), reverse=True)
-            output["large_deals"] = parsed[:30]
-        else:
-            output["status"] = f"NSE HTTP {r_deals.status_code} (cloud IP throttled)"
-    except Exception as e:
-        output["status"] = f"NSE unavailable from runner ({type(e).__name__})"
-    return output
-
-
-def main():
-    print("Fetching Sector Wind (US & India)...")
-    us_sectors = get_sector_wind(US_SECTORS, "SPY")
-    in_sectors = get_sector_wind(INDIA_SECTORS, "^NSEI")
-
-    print("Fetching US Top 10 Funds & Billionaires (SEC 13F)...")
-    us_smart = get_us_smart_money()
-
-    print("Fetching India FII/DII & Bulk/Block Deals...")
-    in_smart = get_india_smart_money()
-
-    payload = {
-        "updated_utc": datetime.now(timezone.utc).isoformat(),
-        "us_sector_wind": us_sectors,
-        "india_sector_wind": in_sectors,
-        "us_smart_money": us_smart,
-        "india_smart_money": in_smart,
+    async function loadScreenerData() {
+      try {
+        const res = await fetch(`data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error('data.json not found yet');
+        rawData = await res.json();
+        const dt = new Date(rawData.updated_utc);
+        document.getElementById('last-updated').textContent =
+          `Updated: ${dt.toLocaleString()} (Auto-refreshes every 30m)`;
+        renderIndexes();
+      } catch (err) {
+        document.getElementById('last-updated').textContent =
+          'Waiting for GitHub Action run to generate data.json...';
+      }
     }
 
-    with open("smart_money.json", "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2)
-    print("Saved smart_money.json successfully.")
+    async function loadSmartMoneyData() {
+      try {
+        const res = await fetch(`smart_money.json?t=${Date.now()}`);
+        if (res.ok) smartData = await res.json();
+      } catch (err) {
+        console.warn('smart_money.json not available yet');
+      }
+    }
 
+    function renderIndexes() {
+      const container = document.getElementById('indexes-container');
+      container.innerHTML = '';
+      if (!rawData || !rawData.indexes) return;
 
-if __name__ == "__main__":
-    main()
+      for (const [region, list] of Object.entries(rawData.indexes)) {
+        for (const item of list) {
+          const isPos = (item.pct_change || 0) >= 0;
+          const sign = isPos ? '+' : '';
+          const card = document.createElement('div');
+          card.className = 'idx-card';
+          card.innerHTML = `
+            <div class="idx-region">${region}</div>
+            <div class="idx-name">${item.name}</div>
+            <div>
+              <span class="idx-price">${item.price ? item.price.toLocaleString() : '-'}</span>
+              <span class="idx-chg ${isPos ? 'pos' : 'neg'}">
+                ${item.pct_change !== null ? `${sign}${item.pct_change.toFixed(2)}%` : ''}
+              </span>
+            </div>
+          `;
+          container.appendChild(card);
+        }
+      }
+    }
+
+    function setView(view, btn) {
+      currentView = view;
+      document.querySelectorAll('.tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderActiveView();
+    }
+
+    function renderActiveView() {
+      if (currentView === 'SMART_MONEY') {
+        renderSmartMoney();
+      } else {
+        renderScreenerTables();
+      }
+    }
+
+    function renderScreenerTables() {
+      const container = document.getElementById('tables-container');
+      container.innerHTML = '';
+      if (!rawData || !rawData.regions) return;
+
+      const query = document.getElementById('search-input').value.trim().toLowerCase();
+      const regionsToShow = currentView === 'ALL' ? ['US', 'EUROPE', 'INDIA'] : [currentView];
+
+      for (const region of regionsToShow) {
+        const rows = (rawData.regions[region] || []).filter(r =>
+          !query ||
+          r.symbol.toLowerCase().includes(query) ||
+          r.sector.toLowerCase().includes(query) ||
+          r.why_down.toLowerCase().includes(query)
+        );
+
+        const block = document.createElement('div');
+        block.className = 'region-block';
+        block.innerHTML = `
+          <div class="region-title">
+            UNDERVALUED WITH STRONG FUNDAMENTALS — ${region} (${rows.length})
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>NO</th><th>TICKER</th><th>SECTOR</th>
+                  <th class="num">PRICE</th><th class="num">FALL</th>
+                  <th class="num">P/E</th><th class="num">FP/E</th>
+                  <th class="num">ROE</th><th class="num">SCORE</th>
+                  <th class="num">UPSIDE</th><th class="num">MOS</th>
+                  <th>BASIS</th><th>WHY DOWN (3-4 WDS)</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows.length === 0 ? `<tr><td colspan="13" style="text-align:center;color:var(--muted);">No matching stocks</td></tr>` :
+                  rows.map((r, idx) => {
+                    const plusCount = (r.basis.match(/\+/g) || []).length + 1;
+                    const basisClass = plusCount >= 3 ? 'pill-basis-3' : (plusCount === 2 ? 'pill-basis-2' : 'pill-basis-1');
+                    return `
+                      <tr>
+                        <td>${idx + 1}</td>
+                        <td><a class="ticker-badge" href="https://finance.yahoo.com/quote/${encodeURIComponent(r.symbol)}" target="_blank" rel="noopener">${r.symbol}</a></td>
+                        <td>${r.sector}</td>
+                        <td class="num">${r.price !== null ? r.price.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2}) : '-'}</td>
+                        <td class="num neg">-${Math.round(r.fall)}%</td>
+                        <td class="num">${r.pe !== null ? r.pe.toFixed(1) : '-'}</td>
+                        <td class="num">${r.fpe !== null ? r.fpe.toFixed(1) : '-'}</td>
+                        <td class="num">${r.roe !== null ? Math.round(r.roe * 100) + '%' : '-'}</td>
+                        <td class="num" title="Passed: ${(r.flags || []).join(' ')}"><span class="pill pill-score">${r.points}/${r.possible} (${Math.round(r.score)}%)</span></td>
+                        <td class="num pos" style="font-weight:700;">${r.upside !== null ? '+' + Math.round(r.upside) + '%' : '-'}</td>
+                        <td class="num">${r.mos ? r.mos + 'm' : '-'}</td>
+                        <td><span class="pill ${basisClass}">${r.basis}</span></td>
+                        <td class="why-tag">${r.why_down}</td>
+                      </tr>
+                    `;
+                  }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+        container.appendChild(block);
+      }
+    }
+
+    function renderSectorTable(title, list, query) {
+      const rows = (list || []).filter(s => !query || s.sector.toLowerCase().includes(query) || s.symbol.toLowerCase().includes(query));
+      return `
+        <div>
+          <div class="region-title">${title}</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>SECTOR</th><th class="num">1M %</th><th class="num">3M %</th>
+                  <th class="num">VS BENCH</th><th>WIND</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows.map(s => {
+                  const pillCls = s.stance === 'BULLISH' ? 'pill-bull' : (s.stance === 'BEARISH' ? 'pill-bear' : 'pill-neutral');
+                  return `
+                    <tr>
+                      <td><strong>${s.sector}</strong> <span style="color:var(--muted);font-size:0.75rem;">${s.symbol}</span></td>
+                      <td class="num ${s.ret_1m >= 0 ? 'pos' : 'neg'}">${s.ret_1m > 0 ? '+' : ''}${s.ret_1m}%</td>
+                      <td class="num ${s.ret_3m >= 0 ? 'pos' : 'neg'}">${s.ret_3m > 0 ? '+' : ''}${s.ret_3m}%</td>
+                      <td class="num ${s.rel_vs_bench >= 0 ? 'pos' : 'neg'}">${s.rel_vs_bench > 0 ? '+' : ''}${s.rel_vs_bench}%</td>
+                      <td><span class="pill ${pillCls}">${s.stance}</span></td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSmartMoney() {
+      const container = document.getElementById('tables-container');
+      const query = document.getElementById('search-input').value.trim().toLowerCase();
+
+      if (!smartData) {
+        container.innerHTML = `<div class="idx-card" style="padding:24px;color:var(--muted);">Waiting for <code>fetch_smart_money.py</code> to generate <code>smart_money.json</code>...</div>`;
+        return;
+      }
+
+      const us = smartData.us_smart_money || {};
+      const ind = smartData.india_smart_money || {};
+
+      // 1. Sector Wind (US & India)
+      let html = `<div class="two-col">
+        ${renderSectorTable('USA SECTOR WIND (VS S&P 500)', smartData.us_sector_wind, query)}
+        ${renderSectorTable('INDIA SECTOR WIND (VS NIFTY 50)', smartData.india_sector_wind, query)}
+      </div>`;
+
+      // 2. US Consensus Buys & Sells
+      const cBuys = (us.consensus_buys || []).filter(x => !query || x.issuer.toLowerCase().includes(query) || x.funds.join(' ').toLowerCase().includes(query));
+      const cSells = (us.consensus_sells || []).filter(x => !query || x.issuer.toLowerCase().includes(query) || x.funds.join(' ').toLowerCase().includes(query));
+
+      html += `<div class="two-col">
+        <div>
+          <div class="region-title">USA CONSENSUS BUYS (13F OVERLAP)</div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>COMPANY</th><th class="num">FUNDS</th><th class="num">ADDED ($M)</th><th>BUYERS</th></tr></thead>
+            <tbody>${cBuys.length ? cBuys.map(b => `
+              <tr>
+                <td><strong>${b.issuer}</strong></td>
+                <td class="num"><span class="pill pill-bull">${b.fund_count}</span></td>
+                <td class="num pos">+$${b.total_added_m.toLocaleString()}M</td>
+                <td class="why-tag">${b.funds.join(', ')}</td>
+              </tr>`).join('') : `<tr><td colspan="4" style="color:var(--muted);text-align:center;">No matching consensus buys</td></tr>`}
+            </tbody>
+          </table></div>
+        </div>
+        <div>
+          <div class="region-title">USA CONSENSUS SELLS (13F OVERLAP)</div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>COMPANY</th><th class="num">FUNDS</th><th class="num">SOLD ($M)</th><th>SELLERS</th></tr></thead>
+            <tbody>${cSells.length ? cSells.map(s => `
+              <tr>
+                <td><strong>${s.issuer}</strong></td>
+                <td class="num"><span class="pill pill-bear">${s.fund_count}</span></td>
+                <td class="num neg">-$${s.total_sold_m.toLocaleString()}M</td>
+                <td class="why-tag">${s.funds.join(', ')}</td>
+              </tr>`).join('') : `<tr><td colspan="4" style="color:var(--muted);text-align:center;">No matching consensus sells</td></tr>`}
+            </tbody>
+          </table></div>
+        </div>
+      </div>`;
+
+      // 3. India FII/DII + Bulk/Block Deals
+      const deals = (ind.large_deals || []).filter(d => !query || d.symbol.toLowerCase().includes(query) || d.client.toLowerCase().includes(query));
+      html += `<div class="region-block">
+        <div class="region-title">
+          <span>INDIA SMART MONEY — FII/DII & BULK/BLOCK DEALS</span>
+          <span style="font-size:0.78rem;color:var(--muted);">${ind.status !== 'ok' ? ind.status : ''}</span>
+        </div>`;
+
+      if (ind.fii_dii && ind.fii_dii.length) {
+        html += `<div class="indexes-grid" style="margin-bottom:14px;">` + ind.fii_dii.map(f => `
+          <div class="idx-card">
+            <div class="idx-region">${f.date}</div>
+            <div class="idx-name">${f.category}</div>
+            <div class="idx-price ${f.net_cr >= 0 ? 'pos' : 'neg'}">
+              ${f.net_cr >= 0 ? '+' : ''}₹${f.net_cr.toLocaleString()} Cr
+            </div>
+          </div>`).join('') + `</div>`;
+      }
+
+      html += `<div class="table-wrap"><table>
+        <thead><tr><th>DATE</th><th>STOCK</th><th>ACTION</th><th>INVESTOR / FUND</th><th class="num">PRICE (₹)</th><th class="num">VALUE (₹ Cr)</th></tr></thead>
+        <tbody>${deals.length ? deals.map(d => `
+          <tr>
+            <td>${d.date}</td>
+            <td><a class="ticker-badge" href="https://finance.yahoo.com/quote/${encodeURIComponent(d.symbol)}.NS" target="_blank" rel="noopener">${d.symbol}</a></td>
+            <td><span class="pill ${d.action === 'BUY' ? 'pill-bull' : 'pill-bear'}">${d.action}</span></td>
+            <td>${d.is_whale ? '⭐ ' : ''}${d.client}</td>
+            <td class="num">${d.price.toLocaleString()}</td>
+            <td class="num"><strong>₹${d.val_cr.toLocaleString()} Cr</strong></td>
+          </tr>`).join('') : `<tr><td colspan="6" style="color:var(--muted);text-align:center;">No recent NSE deals loaded (${ind.status || 'none'})</td></tr>`}
+        </tbody>
+      </table></div></div>`;
+
+      // 4. Individual US Top 10 Funds & Billionaires Breakdown
+      const funds = (us.funds || []).filter(f =>
+        !query ||
+        f.fund.toLowerCase().includes(query) ||
+        JSON.stringify(f.top_buys).toLowerCase().includes(query) ||
+        JSON.stringify(f.top_sells).toLowerCase().includes(query)
+      );
+
+      html += `<div class="region-block">
+        <div class="region-title">TOP 10 US FUNDS & BILLIONAIRES — BIGGEST QUARTER MOVES (SEC 13F)</div>
+        <div class="fund-grid">
+          ${funds.map(f => `
+            <div class="fund-card">
+              <div class="fund-header">
+                <span class="fund-name">${f.fund}</span>
+                <span class="fund-meta">${f.category} • Filed ${f.filing_date}</span>
+              </div>
+              <div style="font-size:0.72rem;color:var(--green);font-weight:700;margin-bottom:4px;">TOP BUYS</div>
+              ${f.top_buys.length ? f.top_buys.map(b => `
+                <div class="move-row">
+                  <span class="move-issuer" title="${b.issuer}">${b.issuer}</span>
+                  <span class="pos">${b.action} (+$${b.val_change_m}M)</span>
+                </div>`).join('') : `<div class="move-row" style="color:var(--muted);">No major buys</div>`}
+              <div style="font-size:0.72rem;color:var(--red);font-weight:700;margin:10px 0 4px;">TOP SELLS</div>
+              ${f.top_sells.length ? f.top_sells.map(s => `
+                <div class="move-row">
+                  <span class="move-issuer" title="${s.issuer}">${s.issuer}</span>
+                  <span class="neg">${s.action} ($${s.val_change_m}M)</span>
+                </div>`).join('') : `<div class="move-row" style="color:var(--muted);">No major sells</div>`}
+            </div>
+          `).join('')}
+        </div>
+      </div>`;
+
+      container.innerHTML = html;
+    }
+
+    loadAll();
+    setInterval(loadAll, 5 * 60 * 1000);
+  </script>
+</body>
+</html>
