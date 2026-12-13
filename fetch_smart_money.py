@@ -51,38 +51,41 @@ INDIA_WATCHLIST_KEYWORDS = [
 
 def get_sector_wind(sector_map, benchmark_ticker):
     results = []
-    tickers = list(sector_map.keys()) + [benchmark_ticker]
     try:
-        df = yf.download(tickers, period="4mo", interval="1d", progress=False, auto_adjust=True)
-        close = df["Close"] if "Close" in df else df
-        bench = close[benchmark_ticker].dropna()
-        bench_1m = ((bench.iloc[-1] / bench.iloc[-22]) - 1) * 100 if len(bench) >= 22 else 0
+        bench_hist = yf.Ticker(benchmark_ticker).history(period="4mo", interval="1d", auto_adjust=True)
+        bench = bench_hist["Close"].dropna() if not bench_hist.empty else []
+        bench_1m = ((float(bench.iloc[-1]) / float(bench.iloc[-22])) - 1) * 100 if len(bench) >= 22 else 0.0
 
         for sym, name in sector_map.items():
-            if sym not in close:
-                continue
-            s = close[sym].dropna()
-            if len(s) < 22:
-                continue
-            ret_1m = ((s.iloc[-1] / s.iloc[-22]) - 1) * 100
-            ret_3m = ((s.iloc[-1] / s.iloc[-64]) - 1) * 100 if len(s) >= 64 else ret_1m
-            rel_1m = ret_1m - bench_1m
+            try:
+                hist = yf.Ticker(sym).history(period="4mo", interval="1d", auto_adjust=True)
+                if hist.empty or "Close" not in hist:
+                    continue
+                s = hist["Close"].dropna()
+                if len(s) < 22:
+                    continue
+                latest = float(s.iloc[-1])
+                ret_1m = ((latest / float(s.iloc[-22])) - 1) * 100
+                ret_3m = ((latest / float(s.iloc[-64])) - 1) * 100 if len(s) >= 64 else ret_1m
+                rel_1m = ret_1m - bench_1m
 
-            if ret_1m > 2 and rel_1m > 0.5:
-                stance = "BULLISH"
-            elif ret_1m < -2 and rel_1m < -0.5:
-                stance = "BEARISH"
-            else:
-                stance = "NEUTRAL"
+                if ret_1m > 2 and rel_1m > 0.5:
+                    stance = "BULLISH"
+                elif ret_1m < -2 and rel_1m < -0.5:
+                    stance = "BEARISH"
+                else:
+                    stance = "NEUTRAL"
 
-            results.append({
-                "symbol": sym,
-                "sector": name,
-                "ret_1m": round(float(ret_1m), 2),
-                "ret_3m": round(float(ret_3m), 2),
-                "rel_vs_bench": round(float(rel_1m), 2),
-                "stance": stance,
-            })
+                results.append({
+                    "symbol": sym,
+                    "sector": name,
+                    "ret_1m": round(ret_1m, 2),
+                    "ret_3m": round(ret_3m, 2),
+                    "rel_vs_bench": round(rel_1m, 2),
+                    "stance": stance,
+                })
+            except Exception as e:
+                print(f"Sector ticker error ({sym}): {e}")
         results.sort(key=lambda x: x["rel_vs_bench"], reverse=True)
     except Exception as e:
         print(f"Sector fetch error ({benchmark_ticker}): {e}")
