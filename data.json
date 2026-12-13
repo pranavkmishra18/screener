@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-13T20:48:18Z",
+  "updated_utc": "2026-12-13T20:52:51Z",
   "period": "5y",
   "min_fall": 25,
   "min_score": 55,
-  "total_scanned": 318,
+  "total_scanned": 322,
   "indexes": {
     "US": [
       {

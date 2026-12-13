@@ -1,0 +1,1415 @@
+{
+  "updated_utc": "2026-12-13T20:53:12.854348+00:00",
+  "us_sector_wind": [],
+  "india_sector_wind": [
+    {
+      "symbol": "^NSEBANK",
+      "sector": "Banking",
+      "ret_1m": 6.19,
+      "ret_3m": 13.69,
+      "rel_vs_bench": 3.55,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "sector": "Realty",
+      "ret_1m": 5.88,
+      "ret_3m": 6.11,
+      "rel_vs_bench": 3.24,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXIT",
+      "sector": "IT",
+      "ret_1m": 5.87,
+      "ret_3m": 14.42,
+      "rel_vs_bench": 3.23,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXPHARMA",
+      "sector": "Pharma",
+      "ret_1m": 5.03,
+      "ret_3m": 12.44,
+      "rel_vs_bench": 2.39,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "sector": "FMCG",
+      "ret_1m": 4.16,
+      "ret_3m": 7.43,
+      "rel_vs_bench": 1.52,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXAUTO",
+      "sector": "Auto",
+      "ret_1m": 0.62,
+      "ret_3m": 3.33,
+      "rel_vs_bench": -2.02,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXINFRA",
+      "sector": "Infra",
+      "ret_1m": -1.84,
+      "ret_3m": 2.53,
+      "rel_vs_bench": -4.48,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXENERGY",
+      "sector": "Energy",
+      "ret_1m": -2.25,
+      "ret_3m": -3.65,
+      "rel_vs_bench": -4.89,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXMETAL",
+      "sector": "Metals",
+      "ret_1m": -8.95,
+      "ret_3m": -11.51,
+      "rel_vs_bench": -11.59,
+      "stance": "BEARISH"
+    }
+  ],
+  "us_smart_money": {
+    "funds": [
+      {
+        "fund": "Warren Buffett (Berkshire)",
+        "category": "Billionaire",
+        "filing_date": "2026-11-16",
+        "top_buys": [
+          {
+            "issuer": "LENNAR CORP",
+            "action": "ADDED",
+            "pct_change": 98.6,
+            "val_change_m": 937.7,
+            "curr_val_m": 2124.1
+          },
+          {
+            "issuer": "BENDING SPOONS SPA",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 689.4,
+            "curr_val_m": 689.4
+          },
+          {
+            "issuer": "LENNAR CORP",
+            "action": "ADDED",
+            "pct_change": 85.5,
+            "val_change_m": 17.8,
+            "curr_val_m": 44.2
+          },
+          {
+            "issuer": "DELTA AIR LINES INC",
+            "action": "ADDED",
+            "pct_change": 12.4,
+            "val_change_m": 10.4,
+            "curr_val_m": 5379.0
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "VERISIGN INC",
+            "action": "REDUCED",
+            "pct_change": -34.1,
+            "val_change_m": -591.4,
+            "curr_val_m": 1670.1
+          },
+          {
+            "issuer": "CAPITAL ONE FINL CORP",
+            "action": "REDUCED",
+            "pct_change": -61.7,
+            "val_change_m": -379.8,
+            "curr_val_m": 222.0
+          },
+          {
+            "issuer": "KROGER CO",
+            "action": "REDUCED",
+            "pct_change": -10.3,
+            "val_change_m": -114.0,
+            "curr_val_m": 2051.7
+          },
+          {
+            "issuer": "NUCOR CORP",
+            "action": "REDUCED",
+            "pct_change": -14.9,
+            "val_change_m": -44.3,
+            "curr_val_m": 369.5
+          }
+        ]
+      },
+      {
+        "fund": "BlackRock",
+        "category": "Top Fund",
+        "filing_date": "2024-08-13",
+        "top_buys": [
+          {
+            "issuer": "NVIDIA CORPORATION",
+            "action": "ADDED",
+            "pct_change": 909.3,
+            "val_change_m": 62559.6,
+            "curr_val_m": 227223.4
+          },
+          {
+            "issuer": "EXXON MOBIL CORP",
+            "action": "ADDED",
+            "pct_change": 11.3,
+            "val_change_m": 3228.4,
+            "curr_val_m": 34928.0
+          },
+          {
+            "issuer": "GE VERNOVA INC",
+            "action": "ADDED",
+            "pct_change": 419758.9,
+            "val_change_m": 3098.7,
+            "curr_val_m": 3099.3
+          },
+          {
+            "issuer": "CRH PLC",
+            "action": "ADDED",
+            "pct_change": 1058.1,
+            "val_change_m": 2382.9,
+            "curr_val_m": 2645.7
+          },
+          {
+            "issuer": "LABCORP HOLDINGS INC",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 1931.9,
+            "curr_val_m": 1931.9
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "PIONEER NAT RES CO",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -4226.1,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "SUPER MICRO COMPUTER INC",
+            "action": "REDUCED",
+            "pct_change": -25.4,
+            "val_change_m": -2150.4,
+            "curr_val_m": 3291.8
+          },
+          {
+            "issuer": "LABORATORY CORP AMER HLDGS",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -2061.0,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "SHOCKWAVE MED INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -1232.1,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "OLD DOMINION FREIGHT LINE IN",
+            "action": "REDUCED",
+            "pct_change": -11.2,
+            "val_change_m": -1141.3,
+            "curr_val_m": 2861.3
+          }
+        ]
+      },
+      {
+        "fund": "Vanguard Group",
+        "category": "Top Fund",
+        "filing_date": "2026-01-29",
+        "top_buys": [
+          {
+            "issuer": "TOTALENERGIES SE",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 5337.3,
+            "curr_val_m": 5337.3
+          },
+          {
+            "issuer": "QNITY ELECTRONICS INC",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 2226.6,
+            "curr_val_m": 2226.6
+          },
+          {
+            "issuer": "CRH PLC",
+            "action": "ADDED",
+            "pct_change": 22.7,
+            "val_change_m": 2141.1,
+            "curr_val_m": 9873.9
+          },
+          {
+            "issuer": "CARVANA CO",
+            "action": "ADDED",
+            "pct_change": 24.7,
+            "val_change_m": 2007.0,
+            "curr_val_m": 7082.8
+          },
+          {
+            "issuer": "FLEX LTD",
+            "action": "ADDED",
+            "pct_change": 196.1,
+            "val_change_m": 1582.6,
+            "curr_val_m": 2341.1
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "KELLANOVA",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -2741.1,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "MR COOPER GROUP INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -1409.3,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "INTERPUBLIC GROUP COS INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -1240.2,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "LIGHT & WONDER INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -666.0,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "CUSHMAN WAKEFIELD PLC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -578.0,
+            "curr_val_m": 0.0
+          }
+        ]
+      },
+      {
+        "fund": "State Street",
+        "category": "Top Fund",
+        "filing_date": "2026-11-12",
+        "top_buys": [
+          {
+            "issuer": "EXXONMOBIL HOLDINGS CORP",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 34620.1,
+            "curr_val_m": 34620.1
+          },
+          {
+            "issuer": "HONEYWELL INTL INC",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 4063.6,
+            "curr_val_m": 4063.6
+          },
+          {
+            "issuer": "ONEOK INC NEW",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 3536.9,
+            "curr_val_m": 3536.9
+          },
+          {
+            "issuer": "CROWDSTRIKE HLDGS INC",
+            "action": "ADDED",
+            "pct_change": 301.5,
+            "val_change_m": 3474.1,
+            "curr_val_m": 12314.2
+          },
+          {
+            "issuer": "SPACE EXPLORATION TECHN CORP",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 2917.1,
+            "curr_val_m": 2917.1
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "EXXON MOBIL CORP",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -28275.3,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "ONEOK INC NEW",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -3793.5,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "ELECTRONIC ARTS INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -2880.5,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "AVALONBAY CMNTYS INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -1725.8,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "CARNIVAL CORP",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -1663.3,
+            "curr_val_m": 0.0
+          }
+        ]
+      },
+      {
+        "fund": "Ray Dalio (Bridgewater)",
+        "category": "Hedge Fund",
+        "filing_date": "2026-11-16",
+        "top_buys": [
+          {
+            "issuer": "QUALCOMM INC",
+            "action": "ADDED",
+            "pct_change": 440.5,
+            "val_change_m": 131.6,
+            "curr_val_m": 161.6
+          },
+          {
+            "issuer": "APPLOVIN CORP",
+            "action": "ADDED",
+            "pct_change": 365.9,
+            "val_change_m": 122.8,
+            "curr_val_m": 198.4
+          },
+          {
+            "issuer": "QORVO INC",
+            "action": "ADDED",
+            "pct_change": 3345.0,
+            "val_change_m": 119.4,
+            "curr_val_m": 122.3
+          },
+          {
+            "issuer": "MICRON TECHNOLOGY INC",
+            "action": "ADDED",
+            "pct_change": 103.2,
+            "val_change_m": 117.9,
+            "curr_val_m": 252.6
+          },
+          {
+            "issuer": "SANDISK CORP",
+            "action": "ADDED",
+            "pct_change": 20958.7,
+            "val_change_m": 115.4,
+            "curr_val_m": 116.1
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "STATE STR SPDR S&P 500 ETF T",
+            "action": "REDUCED",
+            "pct_change": -36.0,
+            "val_change_m": -1377.6,
+            "curr_val_m": 2595.5
+          },
+          {
+            "issuer": "ISHARES TR",
+            "action": "REDUCED",
+            "pct_change": -49.8,
+            "val_change_m": -1093.4,
+            "curr_val_m": 1154.9
+          },
+          {
+            "issuer": "ALPHABET INC",
+            "action": "REDUCED",
+            "pct_change": -65.2,
+            "val_change_m": -314.1,
+            "curr_val_m": 158.4
+          },
+          {
+            "issuer": "VANGUARD INDEX FDS",
+            "action": "REDUCED",
+            "pct_change": -83.3,
+            "val_change_m": -261.1,
+            "curr_val_m": 53.7
+          },
+          {
+            "issuer": "AMAZON COM INC",
+            "action": "REDUCED",
+            "pct_change": -52.1,
+            "val_change_m": -240.9,
+            "curr_val_m": 241.9
+          }
+        ]
+      },
+      {
+        "fund": "Ken Griffin (Citadel)",
+        "category": "Hedge Fund",
+        "filing_date": "2026-11-16",
+        "top_buys": [
+          {
+            "issuer": "STATE STR SPDR S&P 500 ETF T",
+            "action": "ADDED",
+            "pct_change": 658.7,
+            "val_change_m": 2201.5,
+            "curr_val_m": 2527.7
+          },
+          {
+            "issuer": "MICROSOFT CORP",
+            "action": "ADDED",
+            "pct_change": 54.9,
+            "val_change_m": 1588.8,
+            "curr_val_m": 2995.3
+          },
+          {
+            "issuer": "MASTERCARD INCORPORATED",
+            "action": "ADDED",
+            "pct_change": 160.7,
+            "val_change_m": 1356.0,
+            "curr_val_m": 2109.9
+          },
+          {
+            "issuer": "ARK ETF TR",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 892.3,
+            "curr_val_m": 892.3
+          },
+          {
+            "issuer": "ROUNDHILL ETF TRUST",
+            "action": "ADDED",
+            "pct_change": 22025.6,
+            "val_change_m": 796.9,
+            "curr_val_m": 801.3
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "ISHARES TR",
+            "action": "REDUCED",
+            "pct_change": -17.0,
+            "val_change_m": -2004.5,
+            "curr_val_m": 11233.2
+          },
+          {
+            "issuer": "AMAZON COM INC",
+            "action": "REDUCED",
+            "pct_change": -55.9,
+            "val_change_m": -1399.2,
+            "curr_val_m": 1194.4
+          },
+          {
+            "issuer": "ELECTRONIC ARTS INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -1211.1,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "SPACE EXPLORATION TECHN CORP",
+            "action": "REDUCED",
+            "pct_change": -94.5,
+            "val_change_m": -833.7,
+            "curr_val_m": 42.8
+          },
+          {
+            "issuer": "ABBVIE INC",
+            "action": "REDUCED",
+            "pct_change": -80.8,
+            "val_change_m": -638.3,
+            "curr_val_m": 159.4
+          }
+        ]
+      },
+      {
+        "fund": "Bill Ackman (Pershing Sq)",
+        "category": "Billionaire",
+        "filing_date": "2026-05-15",
+        "top_buys": [
+          {
+            "issuer": "MICROSOFT CORP",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 2093.0,
+            "curr_val_m": 2093.0
+          },
+          {
+            "issuer": "AMAZON COM INC",
+            "action": "ADDED",
+            "pct_change": 19.2,
+            "val_change_m": 167.4,
+            "curr_val_m": 2385.1
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "ALPHABET INC",
+            "action": "REDUCED",
+            "pct_change": -94.9,
+            "val_change_m": -1844.8,
+            "curr_val_m": 89.4
+          },
+          {
+            "issuer": "HILTON WORLDWIDE HLDGS INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -870.0,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "ALPHABET INC",
+            "action": "REDUCED",
+            "pct_change": -95.2,
+            "val_change_m": -203.0,
+            "curr_val_m": 9.3
+          }
+        ]
+      },
+      {
+        "fund": "Stanley Druckenmiller",
+        "category": "Billionaire",
+        "filing_date": "2026-11-16",
+        "top_buys": [
+          {
+            "issuer": "SEAGATE TECHNOLOGY HLDNGS PL",
+            "action": "ADDED",
+            "pct_change": 180.2,
+            "val_change_m": 197.5,
+            "curr_val_m": 315.2
+          },
+          {
+            "issuer": "UNITY SOFTWARE INC",
+            "action": "ADDED",
+            "pct_change": 435.5,
+            "val_change_m": 140.8,
+            "curr_val_m": 161.9
+          },
+          {
+            "issuer": "FOX CORP",
+            "action": "ADDED",
+            "pct_change": 38.2,
+            "val_change_m": 75.8,
+            "curr_val_m": 190.8
+          },
+          {
+            "issuer": "AMAZON COM INC",
+            "action": "ADDED",
+            "pct_change": 42.7,
+            "val_change_m": 63.4,
+            "curr_val_m": 192.5
+          },
+          {
+            "issuer": "SOMNIGROUP INTERNATIONAL INC",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 61.7,
+            "curr_val_m": 61.7
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "TAIWAN SEMICONDUCTOR MANUFAC",
+            "action": "REDUCED",
+            "pct_change": -94.5,
+            "val_change_m": -266.7,
+            "curr_val_m": 14.9
+          },
+          {
+            "issuer": "STMICROELECTRONICS N V",
+            "action": "REDUCED",
+            "pct_change": -47.9,
+            "val_change_m": -146.2,
+            "curr_val_m": 86.2
+          },
+          {
+            "issuer": "ALPHABET INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -120.2,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "UNITED AIRLS HLDGS INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -108.1,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "SANDISK CORP",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -79.4,
+            "curr_val_m": 0.0
+          }
+        ]
+      },
+      {
+        "fund": "Michael Burry (Scion)",
+        "category": "Billionaire",
+        "filing_date": "2025-11-03",
+        "top_buys": [
+          {
+            "issuer": "MOLINA HEALTHCARE INC",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 23.9,
+            "curr_val_m": 23.9
+          },
+          {
+            "issuer": "SLM CORP",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 13.3,
+            "curr_val_m": 13.3
+          },
+          {
+            "issuer": "BRUKER CORP",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 13.1,
+            "curr_val_m": 13.1
+          },
+          {
+            "issuer": "LULULEMON ATHLETICA INC",
+            "action": "ADDED",
+            "pct_change": 100.0,
+            "val_change_m": 5.9,
+            "curr_val_m": 17.8
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "LAUDER ESTEE COS INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -12.1,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "BRUKER CORP",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -10.3,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "REGENERON PHARMACEUTICALS",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -7.9,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "MERCADOLIBRE INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -7.8,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "UNITEDHEALTH GROUP INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -6.2,
+            "curr_val_m": 0.0
+          }
+        ]
+      },
+      {
+        "fund": "David Tepper (Appaloosa)",
+        "category": "Billionaire",
+        "filing_date": "2026-11-16",
+        "top_buys": [
+          {
+            "issuer": "SPACE EXPLORATION TECHN CORP",
+            "action": "ADDED",
+            "pct_change": 1625.9,
+            "val_change_m": 518.1,
+            "curr_val_m": 556.5
+          },
+          {
+            "issuer": "MICRON TECHNOLOGY INC",
+            "action": "ADDED",
+            "pct_change": 28.2,
+            "val_change_m": 206.0,
+            "curr_val_m": 1331.4
+          },
+          {
+            "issuer": "ORACLE CORP",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 172.2,
+            "curr_val_m": 172.2
+          },
+          {
+            "issuer": "NVIDIA CORPORATION",
+            "action": "ADDED",
+            "pct_change": 31.1,
+            "val_change_m": 151.6,
+            "curr_val_m": 456.8
+          },
+          {
+            "issuer": "APPLIED MATLS INC",
+            "action": "NEW BUY",
+            "pct_change": 100.0,
+            "val_change_m": 115.1,
+            "curr_val_m": 115.1
+          }
+        ],
+        "top_sells": [
+          {
+            "issuer": "ALPHABET INC",
+            "action": "REDUCED",
+            "pct_change": -45.9,
+            "val_change_m": -312.9,
+            "curr_val_m": 340.7
+          },
+          {
+            "issuer": "NRG ENERGY INC",
+            "action": "REDUCED",
+            "pct_change": -19.0,
+            "val_change_m": -120.8,
+            "curr_val_m": 136.3
+          },
+          {
+            "issuer": "ADVANCED MICRO DEVICES INC",
+            "action": "EXITED",
+            "pct_change": -100.0,
+            "val_change_m": -114.7,
+            "curr_val_m": 0.0
+          },
+          {
+            "issuer": "ISHARES INC",
+            "action": "REDUCED",
+            "pct_change": -13.1,
+            "val_change_m": -104.6,
+            "curr_val_m": 385.0
+          },
+          {
+            "issuer": "AMERICAN AIRLINES GROUP INC",
+            "action": "REDUCED",
+            "pct_change": -47.6,
+            "val_change_m": -83.0,
+            "curr_val_m": 52.5
+          }
+        ]
+      }
+    ],
+    "consensus_buys": [
+      {
+        "issuer": "CRH PLC",
+        "fund_count": 4,
+        "funds": [
+          "BlackRock",
+          "Vanguard Group",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_added_m": 4613.9
+      },
+      {
+        "issuer": "APPLOVIN CORP",
+        "fund_count": 4,
+        "funds": [
+          "BlackRock",
+          "Ray Dalio",
+          "Ken Griffin",
+          "Stanley Druckenmiller"
+        ],
+        "total_added_m": 514.1
+      },
+      {
+        "issuer": "EXXONMOBIL HOLDINGS CORP",
+        "fund_count": 3,
+        "funds": [
+          "State Street",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_added_m": 34972.5
+      },
+      {
+        "issuer": "CROWDSTRIKE HLDGS INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "State Street",
+          "Ray Dalio"
+        ],
+        "total_added_m": 5404.1
+      },
+      {
+        "issuer": "SPACE EXPLORATION TECHN CORP",
+        "fund_count": 3,
+        "funds": [
+          "State Street",
+          "Stanley Druckenmiller",
+          "David Tepper"
+        ],
+        "total_added_m": 3465.7
+      },
+      {
+        "issuer": "MONOLITHIC PWR SYS INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_added_m": 1395.5
+      },
+      {
+        "issuer": "CHIPOTLE MEXICAN GRILL INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Vanguard Group",
+          "Ken Griffin"
+        ],
+        "total_added_m": 1198.5
+      },
+      {
+        "issuer": "ARES MANAGEMENT CORPORATION",
+        "fund_count": 3,
+        "funds": [
+          "Vanguard Group",
+          "State Street",
+          "Ken Griffin"
+        ],
+        "total_added_m": 1052.7
+      },
+      {
+        "issuer": "REDDIT INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "State Street",
+          "Ray Dalio"
+        ],
+        "total_added_m": 895.8
+      },
+      {
+        "issuer": "MEDLINE INC",
+        "fund_count": 3,
+        "funds": [
+          "Vanguard Group",
+          "State Street",
+          "Ken Griffin"
+        ],
+        "total_added_m": 873.9
+      },
+      {
+        "issuer": "SOLVENTUM CORP",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_added_m": 873.1
+      },
+      {
+        "issuer": "TEVA PHARMACEUTICAL INDS LTD",
+        "fund_count": 3,
+        "funds": [
+          "State Street",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_added_m": 833.9
+      },
+      {
+        "issuer": "KRYSTAL BIOTECH INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_added_m": 430.5
+      },
+      {
+        "issuer": "MICRON TECHNOLOGY INC",
+        "fund_count": 3,
+        "funds": [
+          "Ray Dalio",
+          "Ken Griffin",
+          "David Tepper"
+        ],
+        "total_added_m": 414.0
+      },
+      {
+        "issuer": "SHARKNINJA INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "State Street",
+          "Ray Dalio"
+        ],
+        "total_added_m": 345.8
+      }
+    ],
+    "consensus_sells": [
+      {
+        "issuer": "ALPHABET INC",
+        "fund_count": 4,
+        "funds": [
+          "Ray Dalio",
+          "Ken Griffin",
+          "Bill Ackman",
+          "David Tepper"
+        ],
+        "total_sold_m": 2343.9
+      },
+      {
+        "issuer": "ALPHABET INC",
+        "fund_count": 4,
+        "funds": [
+          "Ray Dalio",
+          "Ken Griffin",
+          "Bill Ackman",
+          "Stanley Druckenmiller"
+        ],
+        "total_sold_m": 948.7
+      },
+      {
+        "issuer": "EXXON MOBIL CORP",
+        "fund_count": 3,
+        "funds": [
+          "State Street",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 28863.1
+      },
+      {
+        "issuer": "ISHARES TR",
+        "fund_count": 3,
+        "funds": [
+          "State Street",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 3142.5
+      },
+      {
+        "issuer": "AMAZON COM INC",
+        "fund_count": 3,
+        "funds": [
+          "Ray Dalio",
+          "Ken Griffin",
+          "David Tepper"
+        ],
+        "total_sold_m": 1716.9
+      },
+      {
+        "issuer": "TEVA PHARMACEUTICAL INDS LTD",
+        "fund_count": 3,
+        "funds": [
+          "State Street",
+          "Ray Dalio",
+          "Stanley Druckenmiller"
+        ],
+        "total_sold_m": 707.7
+      },
+      {
+        "issuer": "ADVANCED MICRO DEVICES INC",
+        "fund_count": 3,
+        "funds": [
+          "Ken Griffin",
+          "Stanley Druckenmiller",
+          "David Tepper"
+        ],
+        "total_sold_m": 703.5
+      },
+      {
+        "issuer": "AAON INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "State Street",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 536.9
+      },
+      {
+        "issuer": "FMC CORP",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Vanguard Group",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 498.9
+      },
+      {
+        "issuer": "UNITED AIRLS HLDGS INC",
+        "fund_count": 3,
+        "funds": [
+          "Ray Dalio",
+          "Ken Griffin",
+          "Stanley Druckenmiller"
+        ],
+        "total_sold_m": 474.1
+      },
+      {
+        "issuer": "WEATHERFORD INTL PLC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 238.2
+      },
+      {
+        "issuer": "HASBRO INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 230.0
+      },
+      {
+        "issuer": "JANUS HENDERSON GROUP PLC",
+        "fund_count": 3,
+        "funds": [
+          "Vanguard Group",
+          "State Street",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 224.1
+      },
+      {
+        "issuer": "CHENIERE ENERGY INC",
+        "fund_count": 3,
+        "funds": [
+          "BlackRock",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 184.5
+      },
+      {
+        "issuer": "NUCOR CORP",
+        "fund_count": 3,
+        "funds": [
+          "Warren Buffett",
+          "Ray Dalio",
+          "Ken Griffin"
+        ],
+        "total_sold_m": 169.4
+      }
+    ]
+  },
+  "india_smart_money": {
+    "fii_dii": [
+      {
+        "category": "DII",
+        "date": "11-Dec-2026",
+        "buy_cr": 15314.1,
+        "sell_cr": 14041.78,
+        "net_cr": 1272.32
+      },
+      {
+        "category": "FII/FPI",
+        "date": "11-Dec-2026",
+        "buy_cr": 13120.61,
+        "sell_cr": 13565.06,
+        "net_cr": -444.45
+      }
+    ],
+    "large_deals": [
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HIKAL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 258.74,
+        "val_cr": 29.56,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HIKAL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 258.6,
+        "val_cr": 29.55,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 320.05,
+        "val_cr": 21.9,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 320.09,
+        "val_cr": 21.9,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "FAZE3Q",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 653.17,
+        "val_cr": 15.29,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "FAZE3Q",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 653.02,
+        "val_cr": 15.28,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "QUICKHEAL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 230.82,
+        "val_cr": 12.97,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "QUICKHEAL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 230.62,
+        "val_cr": 12.95,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 318.24,
+        "val_cr": 12.46,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 318.1,
+        "val_cr": 12.45,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Blitzquant Research Llp",
+        "action": "BUY",
+        "price": 319.72,
+        "val_cr": 11.78,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Blitzquant Research Llp",
+        "action": "SELL",
+        "price": 319.85,
+        "val_cr": 11.78,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "FAZE3Q",
+        "client": "Ashish Kacholia",
+        "action": "SELL",
+        "price": 632.25,
+        "val_cr": 8.44,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "QUICKHEAL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 231.26,
+        "val_cr": 7.44,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "QUICKHEAL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 230.99,
+        "val_cr": 7.43,
+        "is_whale": true
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "SWIGGY",
+        "client": "Graviton Research Capital Llp",
+        "action": "SELL",
+        "price": 208.12,
+        "val_cr": 492.33,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "SWIGGY",
+        "client": "Graviton Research Capital Llp",
+        "action": "BUY",
+        "price": 208.37,
+        "val_cr": 486.43,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "PIIND",
+        "client": "Graviton Research Capital Llp",
+        "action": "SELL",
+        "price": 1442.14,
+        "val_cr": 137.27,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "PIIND",
+        "client": "Graviton Research Capital Llp",
+        "action": "BUY",
+        "price": 1437.23,
+        "val_cr": 132.45,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "PCJEWELLER",
+        "client": "Jump Trading Financial India Private Limited",
+        "action": "BUY",
+        "price": 14.29,
+        "val_cr": 103.7,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "PCJEWELLER",
+        "client": "Jump Trading Financial India Private Limited",
+        "action": "SELL",
+        "price": 14.3,
+        "val_cr": 102.09,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "SHADOWFAX",
+        "client": "Qualcomm Ventures Llc",
+        "action": "SELL",
+        "price": 300.4,
+        "val_cr": 65.5,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "SHADOWFAX",
+        "client": "Smallcap World Fund Inc",
+        "action": "BUY",
+        "price": 300.4,
+        "val_cr": 63.82,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Plutus Wealth Management Llp",
+        "action": "SELL",
+        "price": 320.93,
+        "val_cr": 62.78,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Plutus Wealth Management Llp",
+        "action": "BUY",
+        "price": 320.84,
+        "val_cr": 62.76,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Microcurves Trading Private Limited",
+        "action": "SELL",
+        "price": 321.81,
+        "val_cr": 58.79,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Microcurves Trading Private Limited",
+        "action": "BUY",
+        "price": 321.67,
+        "val_cr": 58.77,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Algocore Trading Llp",
+        "action": "SELL",
+        "price": 319.36,
+        "val_cr": 44.29,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "HPL",
+        "client": "Algocore Trading Llp",
+        "action": "BUY",
+        "price": 319.24,
+        "val_cr": 44.27,
+        "is_whale": false
+      },
+      {
+        "date": "11-Dec-2026",
+        "symbol": "SHALPAINTS",
+        "client": "Fieldkraft Trading Private Limited",
+        "action": "BUY",
+        "price": 135.65,
+        "val_cr": 40.03,
+        "is_whale": false
+      }
+    ],
+    "status": "ok"
+  }
+}
