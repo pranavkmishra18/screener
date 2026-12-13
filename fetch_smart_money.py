@@ -7,8 +7,9 @@ import requests
 import yfinance as yf
 
 # REQUIRED BY SEC EDGAR: Replace with your own email
+import os
 SEC_HEADERS = {
-    "User-Agent": "GlobalScreenerBot your-email@example.com",
+    "User-Agent": f"GlobalScreenerBot {os.environ.get('SEC_EMAIL', 'contact@pranavkmishra.com')}",
     "Accept-Encoding": "gzip, deflate",
 }
 
