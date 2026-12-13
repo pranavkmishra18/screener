@@ -2,7 +2,7 @@ name: Refresh Stock Screener Every 30 Mins
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '30 1 * * *'
   workflow_dispatch:
   push:
     branches: [ main ]
