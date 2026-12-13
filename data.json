@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-12T10:13:24Z",
+  "updated_utc": "2026-12-13T02:09:36Z",
   "period": "5y",
   "min_fall": 25,
   "min_score": 55,
-  "total_scanned": 316,
+  "total_scanned": 321,
   "indexes": {
     "US": [
       {
@@ -135,7 +135,7 @@
         "mos": 13,
         "basis": "A+E+F",
         "basis_rank": 3,
-        "why_down": "Analyst Rating Reset",
+        "why_down": "Sector Valuation Reset",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -254,7 +254,7 @@
         "possible": 16,
         "score": 93.8,
         "upside_peak": 52.5,
-        "upside": 119.6,
+        "upside": 118.9,
         "mos": 15,
         "basis": "A+E",
         "basis_rank": 2,
