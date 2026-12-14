@@ -1,7 +1,169 @@
 {
-  "updated_utc": "2026-12-13T21:17:22.381344+00:00",
-  "us_sector_wind": [],
-  "india_sector_wind": [],
+  "updated_utc": "2026-12-14T14:51:52.292637+00:00",
+  "us_sector_wind": [
+    {
+      "symbol": "XLC",
+      "sector": "Comm. Services",
+      "ret_1m": 3.72,
+      "ret_3m": -1.84,
+      "rel_vs_bench": 9.83,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLRE",
+      "sector": "Real Estate",
+      "ret_1m": -1.13,
+      "ret_3m": 2.69,
+      "rel_vs_bench": 4.99,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLP",
+      "sector": "Consumer Staples",
+      "ret_1m": -2.22,
+      "ret_3m": 7.04,
+      "rel_vs_bench": 3.89,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLY",
+      "sector": "Consumer Disc.",
+      "ret_1m": -3.2,
+      "ret_3m": 5.39,
+      "rel_vs_bench": 2.91,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLI",
+      "sector": "Industrials",
+      "ret_1m": -3.28,
+      "ret_3m": -2.68,
+      "rel_vs_bench": 2.84,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLU",
+      "sector": "Utilities",
+      "ret_1m": -4.02,
+      "ret_3m": 2.51,
+      "rel_vs_bench": 2.1,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLB",
+      "sector": "Materials",
+      "ret_1m": -4.74,
+      "ret_3m": -1.27,
+      "rel_vs_bench": 1.37,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLV",
+      "sector": "Healthcare",
+      "ret_1m": -5.05,
+      "ret_3m": 6.78,
+      "rel_vs_bench": 1.06,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLF",
+      "sector": "Financials",
+      "ret_1m": -6.24,
+      "ret_3m": -3.65,
+      "rel_vs_bench": -0.12,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLE",
+      "sector": "Energy",
+      "ret_1m": -8.05,
+      "ret_3m": -9.75,
+      "rel_vs_bench": -1.94,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "XLK",
+      "sector": "Technology",
+      "ret_1m": -8.72,
+      "ret_3m": -13.57,
+      "rel_vs_bench": -2.61,
+      "stance": "BEARISH"
+    }
+  ],
+  "india_sector_wind": [
+    {
+      "symbol": "^CNXPHARMA",
+      "sector": "Pharma",
+      "ret_1m": 6.79,
+      "ret_3m": 14.73,
+      "rel_vs_bench": 4.29,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXIT",
+      "sector": "IT",
+      "ret_1m": 5.52,
+      "ret_3m": 17.37,
+      "rel_vs_bench": 3.02,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^NSEBANK",
+      "sector": "Banking",
+      "ret_1m": 4.67,
+      "ret_3m": 14.38,
+      "rel_vs_bench": 2.17,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "sector": "FMCG",
+      "ret_1m": 4.19,
+      "ret_3m": 7.71,
+      "rel_vs_bench": 1.69,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "sector": "Realty",
+      "ret_1m": 2.79,
+      "ret_3m": 10.11,
+      "rel_vs_bench": 0.29,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXAUTO",
+      "sector": "Auto",
+      "ret_1m": 1.58,
+      "ret_3m": 3.7,
+      "rel_vs_bench": -0.92,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXINFRA",
+      "sector": "Infra",
+      "ret_1m": -1.53,
+      "ret_3m": 2.72,
+      "rel_vs_bench": -4.03,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXENERGY",
+      "sector": "Energy",
+      "ret_1m": -1.96,
+      "ret_3m": -4.37,
+      "rel_vs_bench": -4.46,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXMETAL",
+      "sector": "Metals",
+      "ret_1m": -8.58,
+      "ret_3m": -12.81,
+      "rel_vs_bench": -11.08,
+      "stance": "BEARISH"
+    }
+  ],
   "us_smart_money": {
     "funds": [
       {
@@ -1052,288 +1214,288 @@
     "fii_dii": [
       {
         "category": "DII",
-        "date": "11-Dec-2026",
-        "buy_cr": 15314.1,
-        "sell_cr": 14041.78,
-        "net_cr": 1272.32
+        "date": "14-Dec-2026",
+        "buy_cr": 14303.37,
+        "sell_cr": 13491.04,
+        "net_cr": 812.33
       },
       {
         "category": "FII/FPI",
-        "date": "11-Dec-2026",
-        "buy_cr": 13120.61,
-        "sell_cr": 13565.06,
-        "net_cr": -444.45
+        "date": "14-Dec-2026",
+        "buy_cr": 15806.22,
+        "sell_cr": 14064.23,
+        "net_cr": 1741.99
       }
     ],
     "large_deals": [
       {
-        "date": "11-Dec-2026",
-        "symbol": "HIKAL",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 258.74,
-        "val_cr": 29.56,
+        "date": "14-Dec-2026",
+        "symbol": "BALUFORGE",
+        "client": "Morgan Stanley Asia Singapore Pte",
+        "action": "BUY",
+        "price": 518.75,
+        "val_cr": 62.25,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HIKAL",
+        "date": "14-Dec-2026",
+        "symbol": "POONAWALLA",
+        "client": "Kotak Mahindra Mutual Fund",
+        "action": "BUY",
+        "price": 505.0,
+        "val_cr": 51.8,
+        "is_whale": true
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "ADFFOODS",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 250.99,
+        "val_cr": 17.43,
+        "is_whale": true
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "ADFFOODS",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 258.6,
-        "val_cr": 29.55,
+        "price": 250.84,
+        "val_cr": 17.42,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
+        "date": "14-Dec-2026",
+        "symbol": "NELCAST",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 320.05,
-        "val_cr": 21.9,
+        "price": 202.43,
+        "val_cr": 14.84,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
+        "date": "14-Dec-2026",
+        "symbol": "NELCAST",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 320.09,
-        "val_cr": 21.9,
+        "price": 202.54,
+        "val_cr": 14.84,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "FAZE3Q",
+        "date": "14-Dec-2026",
+        "symbol": "IVALUE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 320.33,
+        "val_cr": 13.78,
+        "is_whale": true
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "IVALUE",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 653.17,
-        "val_cr": 15.29,
+        "price": 320.01,
+        "val_cr": 13.76,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "FAZE3Q",
+        "date": "14-Dec-2026",
+        "symbol": "MANAKCOAT",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 653.02,
-        "val_cr": 15.28,
+        "price": 191.95,
+        "val_cr": 11.68,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "QUICKHEAL",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 230.82,
-        "val_cr": 12.97,
-        "is_whale": true
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "QUICKHEAL",
+        "date": "14-Dec-2026",
+        "symbol": "MANAKCOAT",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 230.62,
-        "val_cr": 12.95,
+        "price": 191.81,
+        "val_cr": 11.67,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
+        "date": "14-Dec-2026",
+        "symbol": "ROTO",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 318.24,
-        "val_cr": 12.46,
+        "price": 83.24,
+        "val_cr": 11.21,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 318.1,
-        "val_cr": 12.45,
-        "is_whale": true
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
-        "client": "Blitzquant Research Llp",
-        "action": "BUY",
-        "price": 319.72,
-        "val_cr": 11.78,
-        "is_whale": true
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
-        "client": "Blitzquant Research Llp",
-        "action": "SELL",
-        "price": 319.85,
-        "val_cr": 11.78,
-        "is_whale": true
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "FAZE3Q",
-        "client": "Ashish Kacholia",
-        "action": "SELL",
-        "price": 632.25,
-        "val_cr": 8.44,
-        "is_whale": true
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "QUICKHEAL",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 231.26,
-        "val_cr": 7.44,
-        "is_whale": true
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "QUICKHEAL",
+        "date": "14-Dec-2026",
+        "symbol": "ROTO",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 230.99,
-        "val_cr": 7.43,
+        "price": 83.15,
+        "val_cr": 11.2,
         "is_whale": true
       },
       {
-        "date": "11-Dec-2026",
+        "date": "14-Dec-2026",
+        "symbol": "IVALUE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 319.8,
+        "val_cr": 9.78,
+        "is_whale": true
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "IVALUE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 319.5,
+        "val_cr": 9.77,
+        "is_whale": true
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 381.28,
+        "val_cr": 8.42,
+        "is_whale": true
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 380.88,
+        "val_cr": 8.41,
+        "is_whale": true
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "GMRAIRPORT",
+        "client": "Gqg Partners Emerging Markets Equity Fund",
+        "action": "SELL",
+        "price": 93.0,
+        "val_cr": 1095.38,
+        "is_whale": false
+      },
+      {
+        "date": "14-Dec-2026",
         "symbol": "SWIGGY",
         "client": "Graviton Research Capital Llp",
         "action": "SELL",
-        "price": 208.12,
-        "val_cr": 492.33,
+        "price": 206.58,
+        "val_cr": 319.86,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
+        "date": "14-Dec-2026",
         "symbol": "SWIGGY",
         "client": "Graviton Research Capital Llp",
         "action": "BUY",
-        "price": 208.37,
-        "val_cr": 486.43,
+        "price": 206.19,
+        "val_cr": 317.13,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "PIIND",
-        "client": "Graviton Research Capital Llp",
+        "date": "14-Dec-2026",
+        "symbol": "DELHIVERY",
+        "client": "Nexus Ventures Iii Limited",
         "action": "SELL",
-        "price": 1442.14,
-        "val_cr": 137.27,
+        "price": 475.05,
+        "val_cr": 253.87,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "PIIND",
-        "client": "Graviton Research Capital Llp",
-        "action": "BUY",
-        "price": 1437.23,
-        "val_cr": 132.45,
-        "is_whale": false
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "PCJEWELLER",
-        "client": "Jump Trading Financial India Private Limited",
-        "action": "BUY",
-        "price": 14.29,
-        "val_cr": 103.7,
-        "is_whale": false
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "PCJEWELLER",
-        "client": "Jump Trading Financial India Private Limited",
+        "date": "14-Dec-2026",
+        "symbol": "POONAWALLA",
+        "client": "Mayank Poddar",
         "action": "SELL",
-        "price": 14.3,
-        "val_cr": 102.09,
+        "price": 505.0,
+        "val_cr": 252.5,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "SHADOWFAX",
-        "client": "Qualcomm Ventures Llc",
+        "date": "14-Dec-2026",
+        "symbol": "POONAWALLA",
+        "client": "Mayank Poddar",
         "action": "SELL",
-        "price": 300.4,
-        "val_cr": 65.5,
+        "price": 505.0,
+        "val_cr": 252.5,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "SHADOWFAX",
-        "client": "Smallcap World Fund Inc",
+        "date": "14-Dec-2026",
+        "symbol": "POONAWALLA",
+        "client": "Sageone Investment Managers Llp",
         "action": "BUY",
-        "price": 300.4,
-        "val_cr": 63.82,
+        "price": 505.0,
+        "val_cr": 100.0,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
-        "client": "Plutus Wealth Management Llp",
-        "action": "SELL",
-        "price": 320.93,
-        "val_cr": 62.78,
-        "is_whale": false
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
-        "client": "Plutus Wealth Management Llp",
-        "action": "BUY",
-        "price": 320.84,
-        "val_cr": 62.76,
-        "is_whale": false
-      },
-      {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
+        "date": "14-Dec-2026",
+        "symbol": "AVANTIFEED",
         "client": "Microcurves Trading Private Limited",
         "action": "SELL",
-        "price": 321.81,
-        "val_cr": 58.79,
+        "price": 805.03,
+        "val_cr": 77.06,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
+        "date": "14-Dec-2026",
+        "symbol": "AVANTIFEED",
         "client": "Microcurves Trading Private Limited",
         "action": "BUY",
-        "price": 321.67,
-        "val_cr": 58.77,
+        "price": 804.55,
+        "val_cr": 77.01,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
-        "client": "Algocore Trading Llp",
+        "date": "14-Dec-2026",
+        "symbol": "BALUFORGE",
+        "client": "Arthkumbh Ventures Llp",
         "action": "SELL",
-        "price": 319.36,
-        "val_cr": 44.29,
+        "price": 518.77,
+        "val_cr": 71.34,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "HPL",
-        "client": "Algocore Trading Llp",
+        "date": "14-Dec-2026",
+        "symbol": "POONAWALLA",
+        "client": "Buoyant Capital Private Limited",
         "action": "BUY",
-        "price": 319.24,
-        "val_cr": 44.27,
+        "price": 505.0,
+        "val_cr": 70.7,
         "is_whale": false
       },
       {
-        "date": "11-Dec-2026",
-        "symbol": "SHALPAINTS",
-        "client": "Fieldkraft Trading Private Limited",
+        "date": "14-Dec-2026",
+        "symbol": "AVANTIFEED",
+        "client": "Nk Securities Research Private Limited",
+        "action": "SELL",
+        "price": 806.06,
+        "val_cr": 66.99,
+        "is_whale": false
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "AVANTIFEED",
+        "client": "Nk Securities Research Private Limited",
         "action": "BUY",
-        "price": 135.65,
-        "val_cr": 40.03,
+        "price": 805.73,
+        "val_cr": 66.96,
+        "is_whale": false
+      },
+      {
+        "date": "14-Dec-2026",
+        "symbol": "IVALUE",
+        "client": "Hrti Private Limited",
+        "action": "SELL",
+        "price": 318.31,
+        "val_cr": 34.15,
         "is_whale": false
       }
     ],
