@@ -1,7 +1,169 @@
 {
-  "updated_utc": "2026-12-18T13:13:22.944998+00:00",
-  "us_sector_wind": [],
-  "india_sector_wind": [],
+  "updated_utc": "2026-12-18T22:20:30.689294+00:00",
+  "us_sector_wind": [
+    {
+      "symbol": "XLC",
+      "sector": "Comm. Services",
+      "ret_1m": 7.97,
+      "ret_3m": -0.66,
+      "rel_vs_bench": 8.35,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLK",
+      "sector": "Technology",
+      "ret_1m": 2.72,
+      "ret_3m": -13.64,
+      "rel_vs_bench": 3.11,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLRE",
+      "sector": "Real Estate",
+      "ret_1m": 1.56,
+      "ret_3m": 4.02,
+      "rel_vs_bench": 1.94,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLI",
+      "sector": "Industrials",
+      "ret_1m": 0.8,
+      "ret_3m": -2.35,
+      "rel_vs_bench": 1.19,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLY",
+      "sector": "Consumer Disc.",
+      "ret_1m": -1.28,
+      "ret_3m": 4.85,
+      "rel_vs_bench": -0.9,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLU",
+      "sector": "Utilities",
+      "ret_1m": -1.33,
+      "ret_3m": 5.68,
+      "rel_vs_bench": -0.95,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLV",
+      "sector": "Healthcare",
+      "ret_1m": -1.73,
+      "ret_3m": 5.34,
+      "rel_vs_bench": -1.34,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLE",
+      "sector": "Energy",
+      "ret_1m": -2.02,
+      "ret_3m": -3.86,
+      "rel_vs_bench": -1.64,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "XLP",
+      "sector": "Consumer Staples",
+      "ret_1m": -2.24,
+      "ret_3m": 8.81,
+      "rel_vs_bench": -1.85,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "XLF",
+      "sector": "Financials",
+      "ret_1m": -2.68,
+      "ret_3m": -1.77,
+      "rel_vs_bench": -2.29,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "XLB",
+      "sector": "Materials",
+      "ret_1m": -2.97,
+      "ret_3m": -1.51,
+      "rel_vs_bench": -2.59,
+      "stance": "BEARISH"
+    }
+  ],
+  "india_sector_wind": [
+    {
+      "symbol": "^CNXPHARMA",
+      "sector": "Pharma",
+      "ret_1m": 10.92,
+      "ret_3m": 19.26,
+      "rel_vs_bench": 9.84,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "sector": "FMCG",
+      "ret_1m": 2.67,
+      "ret_3m": 9.04,
+      "rel_vs_bench": 1.6,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXAUTO",
+      "sector": "Auto",
+      "ret_1m": 2.4,
+      "ret_3m": 6.28,
+      "rel_vs_bench": 1.33,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "sector": "Realty",
+      "ret_1m": 2.22,
+      "ret_3m": 16.31,
+      "rel_vs_bench": 1.14,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^NSEBANK",
+      "sector": "Banking",
+      "ret_1m": 2.1,
+      "ret_3m": 13.95,
+      "rel_vs_bench": 1.02,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXIT",
+      "sector": "IT",
+      "ret_1m": 1.91,
+      "ret_3m": 9.15,
+      "rel_vs_bench": 0.83,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXENERGY",
+      "sector": "Energy",
+      "ret_1m": -1.95,
+      "ret_3m": -1.87,
+      "rel_vs_bench": -3.02,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXINFRA",
+      "sector": "Infra",
+      "ret_1m": -2.39,
+      "ret_3m": 4.78,
+      "rel_vs_bench": -3.47,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXMETAL",
+      "sector": "Metals",
+      "ret_1m": -7.5,
+      "ret_3m": -8.51,
+      "rel_vs_bench": -8.57,
+      "stance": "BEARISH"
+    }
+  ],
   "us_smart_money": {
     "funds": [
       {
@@ -1067,273 +1229,273 @@
     ],
     "large_deals": [
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Mirae Asset Mutual Fund",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Societe Generale",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 110.0,
+        "price": 710.0,
+        "val_cr": 142.0,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Mirae Asset Mutual Fund",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Axis Mutual Fund",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 110.0,
+        "price": 710.0,
+        "val_cr": 92.3,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Sbi Mutual Fund",
-        "action": "BUY",
-        "price": 512.06,
-        "val_cr": 100.0,
-        "is_whale": true
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
         "client": "Morgan Stanley Asia Singapore Pte",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 100.0,
+        "price": 710.0,
+        "val_cr": 81.49,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
         "client": "Morgan Stanley Asia Singapore Pte",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 100.0,
+        "price": 710.0,
+        "val_cr": 78.1,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Kotak Mahindra Mutual Fund",
+        "action": "BUY",
+        "price": 710.0,
+        "val_cr": 67.45,
+        "is_whale": true
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Hdfc Mutual Fund",
+        "action": "BUY",
+        "price": 710.0,
+        "val_cr": 49.7,
+        "is_whale": true
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
         "client": "Sbi Mutual Fund",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 100.0,
+        "price": 710.0,
+        "val_cr": 39.76,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Icici Prudential Mutual Fund",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Goldman Sachs Bank Europe Se",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 75.0,
+        "price": 710.0,
+        "val_cr": 35.5,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "GRINFRA",
-        "client": "Icici Prudential Mutual Fund",
-        "action": "BUY",
-        "price": 716.5,
-        "val_cr": 60.09,
-        "is_whale": true
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Icici Life Insurance Limited",
-        "action": "BUY",
-        "price": 512.06,
-        "val_cr": 50.0,
-        "is_whale": true
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
         "client": "Aditya Birla Sun Life Mutual Fund",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 25.0,
+        "price": 710.0,
+        "val_cr": 34.79,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Bofa Securities Europe Sa",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Uti Mutual Fund",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 25.0,
+        "price": 710.0,
+        "val_cr": 27.11,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Hdfc Standard Life Insurance Company Ltd",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Uti Mutual Fund",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 25.0,
+        "price": 710.0,
+        "val_cr": 22.59,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "ORIENTELEC",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Sbi Mutual Fund",
+        "action": "BUY",
+        "price": 710.0,
+        "val_cr": 19.88,
+        "is_whale": true
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Aditya Birla Sun Life Mutual Fund",
+        "action": "BUY",
+        "price": 710.0,
+        "val_cr": 14.91,
+        "is_whale": true
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "KRSNAA",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 192.76,
-        "val_cr": 24.71,
+        "price": 577.78,
+        "val_cr": 10.94,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "ORIENTELEC",
+        "date": "18-Dec-2026",
+        "symbol": "KRSNAA",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 192.67,
-        "val_cr": 24.7,
+        "price": 577.6,
+        "val_cr": 10.93,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Nippon India Investment Unit Trust-Nippon India Ef",
+        "date": "18-Dec-2026",
+        "symbol": "KRSNAA",
+        "client": "Hdfc Life Insurance Company Limited",
+        "action": "SELL",
+        "price": 570.37,
+        "val_cr": 10.52,
+        "is_whale": true
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "KRSNAA",
+        "client": "Blitzquant Research Llp",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 12.8,
+        "price": 579.45,
+        "val_cr": 9.75,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "AWHCL",
+        "date": "18-Dec-2026",
+        "symbol": "KRSNAA",
+        "client": "Blitzquant Research Llp",
+        "action": "SELL",
+        "price": 579.71,
+        "val_cr": 9.75,
+        "is_whale": true
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "JARO",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 343.53,
-        "val_cr": 6.98,
+        "price": 428.17,
+        "val_cr": 9.72,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "AWHCL",
+        "date": "18-Dec-2026",
+        "symbol": "JARO",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 343.27,
-        "val_cr": 6.97,
+        "price": 427.65,
+        "val_cr": 9.71,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Nippon India Investment Unit Trust - Nippon India Small And Mid-Cap Ef",
-        "action": "BUY",
-        "price": 512.06,
-        "val_cr": 1.95,
+        "date": "18-Dec-2026",
+        "symbol": "SPMLINFRA",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 152.23,
+        "val_cr": 8.08,
         "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Peak Xv Partners Investments Vi",
-        "action": "SELL",
-        "price": 512.06,
-        "val_cr": 1327.19,
-        "is_whale": false
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Peak Xv Partners Investments Vi",
-        "action": "SELL",
-        "price": 512.06,
-        "val_cr": 1327.19,
-        "is_whale": false
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Motilal Oswal Mutual Fund",
+        "date": "18-Dec-2026",
+        "symbol": "SPMLINFRA",
+        "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 724.95,
-        "is_whale": false
+        "price": 152.12,
+        "val_cr": 8.07,
+        "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Motilal Oswal Mutual Fund",
+        "date": "18-Dec-2026",
+        "symbol": "HTEL",
+        "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 512.06,
-        "val_cr": 724.95,
-        "is_whale": false
+        "price": 80.44,
+        "val_cr": 3.93,
+        "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Sequoia Capital Global Growth Fund Iii-U.S./ India Annex Fundl.P.",
+        "date": "18-Dec-2026",
+        "symbol": "HTEL",
+        "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 512.06,
-        "val_cr": 308.77,
-        "is_whale": false
+        "price": 80.46,
+        "val_cr": 3.93,
+        "is_whale": true
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Sequoia Capital Global Growth Fund Iii-U.S./ India Annex Fundl.P.",
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Steadview Capital Mauritius Limited",
         "action": "SELL",
-        "price": 512.06,
-        "val_cr": 308.77,
+        "price": 710.0,
+        "val_cr": 817.94,
         "is_whale": false
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "APLAPOLLO",
-        "client": "Graviton Research Capital Llp",
-        "action": "BUY",
-        "price": 1644.07,
-        "val_cr": 302.11,
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Steadview Capital Mauritius Limited",
+        "action": "SELL",
+        "price": 710.0,
+        "val_cr": 817.94,
         "is_whale": false
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "APLAPOLLO",
+        "date": "18-Dec-2026",
+        "symbol": "PREMIERENE",
         "client": "Graviton Research Capital Llp",
         "action": "SELL",
-        "price": 1644.48,
-        "val_cr": 300.66,
+        "price": 715.34,
+        "val_cr": 222.72,
         "is_whale": false
       },
       {
-        "date": "17-Dec-2026",
-        "symbol": "PATANJALI",
+        "date": "18-Dec-2026",
+        "symbol": "PREMIERENE",
         "client": "Graviton Research Capital Llp",
+        "action": "BUY",
+        "price": 714.65,
+        "val_cr": 220.28,
+        "is_whale": false
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "ATOMBERG",
+        "client": "Fidelity Funds - India Focus Fund",
+        "action": "BUY",
+        "price": 173.83,
+        "val_cr": 141.48,
+        "is_whale": false
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "ATOMBERG",
+        "client": "Plutus Wealth Management Llp",
         "action": "SELL",
-        "price": 312.17,
-        "val_cr": 265.69,
-        "is_whale": false
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "PATANJALI",
-        "client": "Graviton Research Capital Llp",
-        "action": "BUY",
-        "price": 312.01,
-        "val_cr": 262.68,
-        "is_whale": false
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Franklin Templeton Mutual Fund",
-        "action": "BUY",
-        "price": 512.06,
-        "val_cr": 100.0,
-        "is_whale": false
-      },
-      {
-        "date": "17-Dec-2026",
-        "symbol": "HONASA",
-        "client": "Franklin Templeton Mutual Fund",
-        "action": "BUY",
-        "price": 512.06,
-        "val_cr": 100.0,
+        "price": 179.01,
+        "val_cr": 108.18,
         "is_whale": false
       }
     ],
