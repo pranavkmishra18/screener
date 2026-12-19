@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-19T12:40:07Z",
+  "updated_utc": "2026-12-19T21:36:55Z",
   "period": "5y",
   "min_fall": 25,
   "min_score": 55,
-  "total_scanned": 321,
+  "total_scanned": 323,
   "indexes": {
     "US": [
       {
@@ -180,11 +180,11 @@
         "possible": 18,
         "score": 100.0,
         "upside_peak": 43.1,
-        "upside": 106.4,
+        "upside": 105.5,
         "mos": 14,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Analyst Rating Reset",
+        "why_down": "Guidance Cut Reset",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -393,7 +393,7 @@
         "mos": 17,
         "basis": "A+E",
         "basis_rank": 2,
-        "why_down": "Mgmt / Restructuring",
+        "why_down": "Guidance Cut Reset",
         "qualifies": true,
         "qualifies_tier2": false
       },
@@ -884,7 +884,7 @@
         "possible": 18,
         "score": 72.2,
         "upside_peak": 133.5,
-        "upside": 22.9,
+        "upside": 22.1,
         "mos": 7,
         "basis": "A",
         "basis_rank": 1,
@@ -1072,7 +1072,7 @@
         "price": 569.9,
         "ath": 796.8,
         "fall": 28.5,
-        "pe": 5.3,
+        "pe": 5.2,
         "fpe": 5.1,
         "roe": 0.1431,
         "flags": [
@@ -1189,7 +1189,7 @@
         "price": 2394.6,
         "ath": 3376.85,
         "fall": 29.1,
-        "pe": 22.9,
+        "pe": 23.1,
         "fpe": 18.6,
         "roe": 0.1961,
         "flags": [
