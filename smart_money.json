@@ -1,7 +1,169 @@
 {
-  "updated_utc": "2026-12-21T06:04:29.367658+00:00",
-  "us_sector_wind": [],
-  "india_sector_wind": [],
+  "updated_utc": "2026-12-21T15:59:05.303594+00:00",
+  "us_sector_wind": [
+    {
+      "symbol": "XLC",
+      "sector": "Comm. Services",
+      "ret_1m": 13.18,
+      "ret_3m": 2.44,
+      "rel_vs_bench": 10.46,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLK",
+      "sector": "Technology",
+      "ret_1m": 4.73,
+      "ret_3m": -14.26,
+      "rel_vs_bench": 2.01,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLI",
+      "sector": "Industrials",
+      "ret_1m": 3.48,
+      "ret_3m": -1.94,
+      "rel_vs_bench": 0.76,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLRE",
+      "sector": "Real Estate",
+      "ret_1m": 2.55,
+      "ret_3m": 3.47,
+      "rel_vs_bench": -0.16,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLY",
+      "sector": "Consumer Disc.",
+      "ret_1m": 1.85,
+      "ret_3m": 5.07,
+      "rel_vs_bench": -0.87,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLV",
+      "sector": "Healthcare",
+      "ret_1m": 0.4,
+      "ret_3m": 4.87,
+      "rel_vs_bench": -2.32,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLU",
+      "sector": "Utilities",
+      "ret_1m": -0.43,
+      "ret_3m": 5.66,
+      "rel_vs_bench": -3.15,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLE",
+      "sector": "Energy",
+      "ret_1m": -0.95,
+      "ret_3m": -2.38,
+      "rel_vs_bench": -3.67,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLF",
+      "sector": "Financials",
+      "ret_1m": -1.05,
+      "ret_3m": 0.36,
+      "rel_vs_bench": -3.77,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLB",
+      "sector": "Materials",
+      "ret_1m": -1.07,
+      "ret_3m": -3.25,
+      "rel_vs_bench": -3.79,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLP",
+      "sector": "Consumer Staples",
+      "ret_1m": -2.79,
+      "ret_3m": 5.59,
+      "rel_vs_bench": -5.5,
+      "stance": "BEARISH"
+    }
+  ],
+  "india_sector_wind": [
+    {
+      "symbol": "^CNXPHARMA",
+      "sector": "Pharma",
+      "ret_1m": 10.07,
+      "ret_3m": 17.49,
+      "rel_vs_bench": 9.88,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXIT",
+      "sector": "IT",
+      "ret_1m": 5.89,
+      "ret_3m": 12.3,
+      "rel_vs_bench": 5.7,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "sector": "Realty",
+      "ret_1m": 0.64,
+      "ret_3m": 11.36,
+      "rel_vs_bench": 0.46,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "sector": "FMCG",
+      "ret_1m": -0.02,
+      "ret_3m": 6.55,
+      "rel_vs_bench": -0.2,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^NSEBANK",
+      "sector": "Banking",
+      "ret_1m": -0.25,
+      "ret_3m": 12.22,
+      "rel_vs_bench": -0.44,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXAUTO",
+      "sector": "Auto",
+      "ret_1m": -1.25,
+      "ret_3m": 3.99,
+      "rel_vs_bench": -1.44,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXENERGY",
+      "sector": "Energy",
+      "ret_1m": -2.93,
+      "ret_3m": -2.87,
+      "rel_vs_bench": -3.12,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXINFRA",
+      "sector": "Infra",
+      "ret_1m": -3.75,
+      "ret_3m": 3.34,
+      "rel_vs_bench": -3.94,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXMETAL",
+      "sector": "Metals",
+      "ret_1m": -6.91,
+      "ret_3m": -10.95,
+      "rel_vs_bench": -7.1,
+      "stance": "BEARISH"
+    }
+  ],
   "us_smart_money": {
     "funds": [
       {
@@ -1052,20 +1214,29 @@
     "fii_dii": [
       {
         "category": "DII",
-        "date": "18-Dec-2026",
-        "buy_cr": 22763.41,
-        "sell_cr": 22914.2,
-        "net_cr": -150.79
+        "date": "21-Dec-2026",
+        "buy_cr": 21493.93,
+        "sell_cr": 13839.29,
+        "net_cr": 7654.64
       },
       {
         "category": "FII/FPI",
-        "date": "18-Dec-2026",
-        "buy_cr": 34773.36,
-        "sell_cr": 30647.19,
-        "net_cr": 4126.17
+        "date": "21-Dec-2026",
+        "buy_cr": 13769.35,
+        "sell_cr": 23199.02,
+        "net_cr": -9429.67
       }
     ],
     "large_deals": [
+      {
+        "date": "21-Dec-2026",
+        "symbol": "ADANIENT",
+        "client": "Goldman Sachs Trust Ii Goldman Sachs Gqg Partners Intl Opportunities Fund",
+        "action": "SELL",
+        "price": 2183.57,
+        "val_cr": 4837.55,
+        "is_whale": true
+      },
       {
         "date": "18-Dec-2026",
         "symbol": "LENSKART",
@@ -1175,6 +1346,24 @@
         "is_whale": true
       },
       {
+        "date": "21-Dec-2026",
+        "symbol": "IVALUE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 320.34,
+        "val_cr": 18.4,
+        "is_whale": true
+      },
+      {
+        "date": "21-Dec-2026",
+        "symbol": "IVALUE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 320.19,
+        "val_cr": 18.39,
+        "is_whale": true
+      },
+      {
         "date": "18-Dec-2026",
         "symbol": "LENSKART",
         "client": "Aditya Birla Sun Life Mutual Fund",
@@ -1184,111 +1373,30 @@
         "is_whale": true
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "KRSNAA",
+        "date": "21-Dec-2026",
+        "symbol": "KALAMANDIR",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 577.78,
-        "val_cr": 10.94,
+        "price": 95.84,
+        "val_cr": 8.14,
         "is_whale": true
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "KRSNAA",
+        "date": "21-Dec-2026",
+        "symbol": "KALAMANDIR",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 577.6,
-        "val_cr": 10.93,
+        "price": 95.75,
+        "val_cr": 8.13,
         "is_whale": true
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "KRSNAA",
-        "client": "Hdfc Life Insurance Company Limited",
+        "date": "21-Dec-2026",
+        "symbol": "ADANIENT",
+        "client": "Gqg Partners Emerging Markets Equity Fund",
         "action": "SELL",
-        "price": 570.37,
-        "val_cr": 10.52,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "KRSNAA",
-        "client": "Blitzquant Research Llp",
-        "action": "BUY",
-        "price": 579.45,
-        "val_cr": 9.75,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "KRSNAA",
-        "client": "Blitzquant Research Llp",
-        "action": "SELL",
-        "price": 579.71,
-        "val_cr": 9.75,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "JARO",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 428.17,
-        "val_cr": 9.72,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "JARO",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 427.65,
-        "val_cr": 9.71,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "SPMLINFRA",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 152.23,
-        "val_cr": 8.08,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "SPMLINFRA",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 152.12,
-        "val_cr": 8.07,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "HTEL",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 80.44,
-        "val_cr": 3.93,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "HTEL",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 80.46,
-        "val_cr": 3.93,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Steadview Capital Mauritius Limited",
-        "action": "SELL",
-        "price": 710.0,
-        "val_cr": 817.94,
+        "price": 2183.57,
+        "val_cr": 1864.61,
         "is_whale": false
       },
       {
@@ -1302,38 +1410,92 @@
       },
       {
         "date": "18-Dec-2026",
-        "symbol": "PREMIERENE",
+        "symbol": "LENSKART",
+        "client": "Max Life Insurance Company Limited",
+        "action": "BUY",
+        "price": 710.0,
+        "val_cr": 92.3,
+        "is_whale": false
+      },
+      {
+        "date": "21-Dec-2026",
+        "symbol": "ANURAS",
+        "client": "Jainam Broking Limited",
+        "action": "SELL",
+        "price": 1441.31,
+        "val_cr": 91.32,
+        "is_whale": false
+      },
+      {
+        "date": "21-Dec-2026",
+        "symbol": "CROMPTON",
         "client": "Graviton Research Capital Llp",
         "action": "SELL",
-        "price": 715.34,
-        "val_cr": 222.72,
+        "price": 222.9,
+        "val_cr": 88.47,
         "is_whale": false
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "PREMIERENE",
+        "date": "21-Dec-2026",
+        "symbol": "CROMPTON",
         "client": "Graviton Research Capital Llp",
         "action": "BUY",
-        "price": 714.65,
-        "val_cr": 220.28,
+        "price": 223.4,
+        "val_cr": 88.4,
         "is_whale": false
       },
       {
         "date": "18-Dec-2026",
-        "symbol": "ATOMBERG",
-        "client": "Fidelity Funds - India Focus Fund",
-        "action": "BUY",
-        "price": 173.83,
-        "val_cr": 141.48,
-        "is_whale": false
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "ATOMBERG",
-        "client": "Plutus Wealth Management Llp",
+        "symbol": "LENSKART",
+        "client": "Ltr Focus Fund",
         "action": "SELL",
-        "price": 179.01,
-        "val_cr": 108.18,
+        "price": 710.0,
+        "val_cr": 83.6,
+        "is_whale": false
+      },
+      {
+        "date": "21-Dec-2026",
+        "symbol": "NAZARA",
+        "client": "Thakkar Nileshkumar Farshuram Huf",
+        "action": "SELL",
+        "price": 376.24,
+        "val_cr": 81.64,
+        "is_whale": false
+      },
+      {
+        "date": "18-Dec-2026",
+        "symbol": "LENSKART",
+        "client": "Bajaj Allianz Life Insurance Company Limited",
+        "action": "BUY",
+        "price": 710.0,
+        "val_cr": 56.8,
+        "is_whale": false
+      },
+      {
+        "date": "21-Dec-2026",
+        "symbol": "SHALPAINTS",
+        "client": "Fieldkraft Trading Private Limited",
+        "action": "SELL",
+        "price": 155.63,
+        "val_cr": 54.06,
+        "is_whale": false
+      },
+      {
+        "date": "21-Dec-2026",
+        "symbol": "SHALPAINTS",
+        "client": "Fieldkraft Trading Private Limited",
+        "action": "BUY",
+        "price": 155.16,
+        "val_cr": 53.92,
+        "is_whale": false
+      },
+      {
+        "date": "21-Dec-2026",
+        "symbol": "HUBTOWN",
+        "client": "Arihant Capital Markets Limited",
+        "action": "BUY",
+        "price": 278.67,
+        "val_cr": 51.37,
         "is_whale": false
       }
     ],
