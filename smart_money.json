@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T00:58:34.807816+00:00",
+  "updated_utc": "2026-12-22T14:30:46.021534+00:00",
   "us_sector_wind": [],
   "india_sector_wind": [],
   "us_smart_money": {
@@ -1052,288 +1052,288 @@
     "fii_dii": [
       {
         "category": "DII",
-        "date": "21-Dec-2026",
-        "buy_cr": 21493.93,
-        "sell_cr": 13839.29,
-        "net_cr": 7654.64
+        "date": "22-Dec-2026",
+        "buy_cr": 15436.64,
+        "sell_cr": 12105.2,
+        "net_cr": 3331.44
       },
       {
         "category": "FII/FPI",
-        "date": "21-Dec-2026",
-        "buy_cr": 13769.35,
-        "sell_cr": 23199.02,
-        "net_cr": -9429.67
+        "date": "22-Dec-2026",
+        "buy_cr": 11542.58,
+        "sell_cr": 14076.89,
+        "net_cr": -2534.31
       }
     ],
     "large_deals": [
       {
-        "date": "21-Dec-2026",
-        "symbol": "ADANIENT",
-        "client": "Goldman Sachs Trust Ii Goldman Sachs Gqg Partners Intl Opportunities Fund",
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Sbi Mutual Fund",
+        "action": "BUY",
+        "price": 1614.0,
+        "val_cr": 710.64,
+        "is_whale": true
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Sbi Mutual Fund",
+        "action": "BUY",
+        "price": 1614.0,
+        "val_cr": 710.64,
+        "is_whale": true
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Jasbir Singh Gujral",
         "action": "SELL",
-        "price": 2183.57,
-        "val_cr": 4837.55,
+        "price": 1614.0,
+        "val_cr": 101.52,
         "is_whale": true
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Societe Generale",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 142.0,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Axis Mutual Fund",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 92.3,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Morgan Stanley Asia Singapore Pte",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 81.49,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Morgan Stanley Asia Singapore Pte",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 78.1,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Kotak Mahindra Mutual Fund",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 67.45,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
+        "date": "22-Dec-2026",
+        "symbol": "TCI",
         "client": "Hdfc Mutual Fund",
         "action": "BUY",
-        "price": 710.0,
-        "val_cr": 49.7,
+        "price": 725.0,
+        "val_cr": 36.25,
         "is_whale": true
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Sbi Mutual Fund",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 39.76,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Goldman Sachs Bank Europe Se",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 35.5,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Aditya Birla Sun Life Mutual Fund",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 34.79,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Uti Mutual Fund",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 27.11,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Uti Mutual Fund",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 22.59,
-        "is_whale": true
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Sbi Mutual Fund",
-        "action": "BUY",
-        "price": 710.0,
-        "val_cr": 19.88,
-        "is_whale": true
-      },
-      {
-        "date": "21-Dec-2026",
-        "symbol": "IVALUE",
-        "client": "J4S Financial Solutions Llp",
+        "date": "22-Dec-2026",
+        "symbol": "TCI",
+        "client": "Hdfc Mutual Fund",
         "action": "SELL",
-        "price": 320.34,
-        "val_cr": 18.4,
+        "price": 725.0,
+        "val_cr": 36.14,
         "is_whale": true
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "IVALUE",
-        "client": "J4S Financial Solutions Llp",
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Modern Die Casting Llp",
+        "action": "SELL",
+        "price": 1614.0,
+        "val_cr": 304.56,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Modern Die Casting Llp",
+        "action": "SELL",
+        "price": 1614.0,
+        "val_cr": 304.56,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Krishna Kumar Pant",
+        "action": "SELL",
+        "price": 1614.0,
+        "val_cr": 101.52,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Ranjeet Singh Lonial",
+        "action": "SELL",
+        "price": 1614.0,
+        "val_cr": 101.52,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SYRMA",
+        "client": "Sanjiv Narayan",
+        "action": "SELL",
+        "price": 1614.0,
+        "val_cr": 101.52,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "TONBO",
+        "client": "Qe Securities Llp",
+        "action": "SELL",
+        "price": 1920.56,
+        "val_cr": 87.65,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "TONBO",
+        "client": "Qe Securities Llp",
         "action": "BUY",
-        "price": 320.19,
-        "val_cr": 18.39,
-        "is_whale": true
+        "price": 1910.89,
+        "val_cr": 87.25,
+        "is_whale": false
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Aditya Birla Sun Life Mutual Fund",
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Microcurves Trading Private Limited",
+        "action": "SELL",
+        "price": 227.52,
+        "val_cr": 85.49,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Microcurves Trading Private Limited",
         "action": "BUY",
-        "price": 710.0,
-        "val_cr": 14.91,
-        "is_whale": true
+        "price": 227.36,
+        "val_cr": 85.43,
+        "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "KALAMANDIR",
-        "client": "J4S Financial Solutions Llp",
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Qe Securities Llp",
         "action": "SELL",
-        "price": 95.84,
-        "val_cr": 8.14,
-        "is_whale": true
+        "price": 225.94,
+        "val_cr": 79.95,
+        "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "KALAMANDIR",
-        "client": "J4S Financial Solutions Llp",
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Qe Securities Llp",
         "action": "BUY",
-        "price": 95.75,
-        "val_cr": 8.13,
-        "is_whale": true
-      },
-      {
-        "date": "21-Dec-2026",
-        "symbol": "ADANIENT",
-        "client": "Gqg Partners Emerging Markets Equity Fund",
-        "action": "SELL",
-        "price": 2183.57,
-        "val_cr": 1864.61,
+        "price": 225.92,
+        "val_cr": 78.26,
         "is_whale": false
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Steadview Capital Mauritius Limited",
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Jump Trading Financial India Private Limited",
         "action": "SELL",
-        "price": 710.0,
-        "val_cr": 817.94,
+        "price": 227.15,
+        "val_cr": 77.77,
         "is_whale": false
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Max Life Insurance Company Limited",
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Jump Trading Financial India Private Limited",
         "action": "BUY",
-        "price": 710.0,
-        "val_cr": 92.3,
+        "price": 226.75,
+        "val_cr": 77.63,
         "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "ANURAS",
-        "client": "Jainam Broking Limited",
+        "date": "22-Dec-2026",
+        "symbol": "TONBO",
+        "client": "Microcurves Trading Private Limited",
         "action": "SELL",
-        "price": 1441.31,
-        "val_cr": 91.32,
+        "price": 1922.16,
+        "val_cr": 70.45,
         "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "CROMPTON",
-        "client": "Graviton Research Capital Llp",
-        "action": "SELL",
-        "price": 222.9,
-        "val_cr": 88.47,
-        "is_whale": false
-      },
-      {
-        "date": "21-Dec-2026",
-        "symbol": "CROMPTON",
-        "client": "Graviton Research Capital Llp",
+        "date": "22-Dec-2026",
+        "symbol": "TONBO",
+        "client": "Microcurves Trading Private Limited",
         "action": "BUY",
-        "price": 223.4,
-        "val_cr": 88.4,
+        "price": 1920.7,
+        "val_cr": 70.39,
         "is_whale": false
       },
       {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Ltr Focus Fund",
+        "date": "22-Dec-2026",
+        "symbol": "TONBO",
+        "client": "Algocore Trading Llp",
         "action": "SELL",
-        "price": 710.0,
-        "val_cr": 83.6,
+        "price": 1911.96,
+        "val_cr": 68.2,
         "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "NAZARA",
-        "client": "Thakkar Nileshkumar Farshuram Huf",
-        "action": "SELL",
-        "price": 376.24,
-        "val_cr": 81.64,
-        "is_whale": false
-      },
-      {
-        "date": "18-Dec-2026",
-        "symbol": "LENSKART",
-        "client": "Bajaj Allianz Life Insurance Company Limited",
+        "date": "22-Dec-2026",
+        "symbol": "TONBO",
+        "client": "Algocore Trading Llp",
         "action": "BUY",
-        "price": 710.0,
-        "val_cr": 56.8,
+        "price": 1911.11,
+        "val_cr": 68.17,
         "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "SHALPAINTS",
-        "client": "Fieldkraft Trading Private Limited",
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Algocore Trading Llp",
         "action": "SELL",
-        "price": 155.63,
-        "val_cr": 54.06,
+        "price": 226.44,
+        "val_cr": 66.42,
         "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
+        "date": "22-Dec-2026",
+        "symbol": "SCI",
+        "client": "Algocore Trading Llp",
+        "action": "BUY",
+        "price": 226.31,
+        "val_cr": 66.38,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
         "symbol": "SHALPAINTS",
         "client": "Fieldkraft Trading Private Limited",
         "action": "BUY",
-        "price": 155.16,
-        "val_cr": 53.92,
+        "price": 129.45,
+        "val_cr": 65.3,
         "is_whale": false
       },
       {
-        "date": "21-Dec-2026",
-        "symbol": "HUBTOWN",
-        "client": "Arihant Capital Markets Limited",
+        "date": "22-Dec-2026",
+        "symbol": "SHALPAINTS",
+        "client": "Fieldkraft Trading Private Limited",
+        "action": "SELL",
+        "price": 127.37,
+        "val_cr": 60.59,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SHALPAINTS",
+        "client": "Hrti Private Limited",
+        "action": "SELL",
+        "price": 129.46,
+        "val_cr": 58.2,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "TONBO",
+        "client": "Hrti Private Limited",
         "action": "BUY",
-        "price": 278.67,
-        "val_cr": 51.37,
+        "price": 1926.89,
+        "val_cr": 55.61,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SHALPAINTS",
+        "client": "Hrti Private Limited",
+        "action": "BUY",
+        "price": 128.58,
+        "val_cr": 52.12,
+        "is_whale": false
+      },
+      {
+        "date": "22-Dec-2026",
+        "symbol": "SHUKRAMED",
+        "client": "Hrti Private Limited",
+        "action": "SELL",
+        "price": 99.51,
+        "val_cr": 46.93,
         "is_whale": false
       }
     ],
