@@ -1,7 +1,169 @@
 {
-  "updated_utc": "2026-12-23T06:25:41.450849+00:00",
-  "us_sector_wind": [],
-  "india_sector_wind": [],
+  "updated_utc": "2026-12-23T14:14:14.171773+00:00",
+  "us_sector_wind": [
+    {
+      "symbol": "XLC",
+      "sector": "Comm. Services",
+      "ret_1m": 12.5,
+      "ret_3m": 1.83,
+      "rel_vs_bench": 9.99,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLK",
+      "sector": "Technology",
+      "ret_1m": 5.08,
+      "ret_3m": -13.97,
+      "rel_vs_bench": 2.56,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLI",
+      "sector": "Industrials",
+      "ret_1m": 3.68,
+      "ret_3m": -1.74,
+      "rel_vs_bench": 1.17,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLRE",
+      "sector": "Real Estate",
+      "ret_1m": 3.47,
+      "ret_3m": 4.39,
+      "rel_vs_bench": 0.96,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLY",
+      "sector": "Consumer Disc.",
+      "ret_1m": 1.67,
+      "ret_3m": 4.88,
+      "rel_vs_bench": -0.85,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLV",
+      "sector": "Healthcare",
+      "ret_1m": 0.74,
+      "ret_3m": 5.23,
+      "rel_vs_bench": -1.77,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLU",
+      "sector": "Utilities",
+      "ret_1m": 0.42,
+      "ret_3m": 6.57,
+      "rel_vs_bench": -2.09,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLE",
+      "sector": "Energy",
+      "ret_1m": 0.11,
+      "ret_3m": -1.34,
+      "rel_vs_bench": -2.41,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLB",
+      "sector": "Materials",
+      "ret_1m": -0.34,
+      "ret_3m": -2.53,
+      "rel_vs_bench": -2.85,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLF",
+      "sector": "Financials",
+      "ret_1m": -0.75,
+      "ret_3m": 0.66,
+      "rel_vs_bench": -3.26,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLP",
+      "sector": "Consumer Staples",
+      "ret_1m": -1.91,
+      "ret_3m": 6.54,
+      "rel_vs_bench": -4.43,
+      "stance": "NEUTRAL"
+    }
+  ],
+  "india_sector_wind": [
+    {
+      "symbol": "^CNXPHARMA",
+      "sector": "Pharma",
+      "ret_1m": 11.5,
+      "ret_3m": 18.5,
+      "rel_vs_bench": 12.56,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXIT",
+      "sector": "IT",
+      "ret_1m": 3.29,
+      "ret_3m": 12.12,
+      "rel_vs_bench": 4.35,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "sector": "FMCG",
+      "ret_1m": 0.11,
+      "ret_3m": 6.87,
+      "rel_vs_bench": 1.18,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "sector": "Realty",
+      "ret_1m": -0.53,
+      "ret_3m": 10.63,
+      "rel_vs_bench": 0.53,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXAUTO",
+      "sector": "Auto",
+      "ret_1m": -1.41,
+      "ret_3m": 4.62,
+      "rel_vs_bench": -0.34,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^NSEBANK",
+      "sector": "Banking",
+      "ret_1m": -2.54,
+      "ret_3m": 11.77,
+      "rel_vs_bench": -1.48,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXENERGY",
+      "sector": "Energy",
+      "ret_1m": -2.98,
+      "ret_3m": -4.14,
+      "rel_vs_bench": -1.92,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXINFRA",
+      "sector": "Infra",
+      "ret_1m": -4.75,
+      "ret_3m": 1.74,
+      "rel_vs_bench": -3.69,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXMETAL",
+      "sector": "Metals",
+      "ret_1m": -6.83,
+      "ret_3m": -12.41,
+      "rel_vs_bench": -5.76,
+      "stance": "BEARISH"
+    }
+  ],
   "us_smart_money": {
     "funds": [
       {
@@ -1052,288 +1214,288 @@
     "fii_dii": [
       {
         "category": "DII",
-        "date": "22-Dec-2026",
-        "buy_cr": 15436.64,
-        "sell_cr": 12105.2,
-        "net_cr": 3331.44
+        "date": "23-Dec-2026",
+        "buy_cr": 12905.22,
+        "sell_cr": 12744.72,
+        "net_cr": 160.5
       },
       {
         "category": "FII/FPI",
-        "date": "22-Dec-2026",
-        "buy_cr": 11542.58,
-        "sell_cr": 14076.89,
-        "net_cr": -2534.31
+        "date": "23-Dec-2026",
+        "buy_cr": 10367.89,
+        "sell_cr": 10353.56,
+        "net_cr": 14.33
       }
     ],
     "large_deals": [
       {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Sbi Mutual Fund",
-        "action": "BUY",
-        "price": 1614.0,
-        "val_cr": 710.64,
+        "date": "23-Dec-2026",
+        "symbol": "JINDRILL",
+        "client": "Blitzquant Research Llp",
+        "action": "SELL",
+        "price": 545.46,
+        "val_cr": 21.95,
         "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Sbi Mutual Fund",
+        "date": "23-Dec-2026",
+        "symbol": "JINDRILL",
+        "client": "Blitzquant Research Llp",
         "action": "BUY",
-        "price": 1614.0,
-        "val_cr": 710.64,
+        "price": 545.22,
+        "val_cr": 21.94,
         "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Jasbir Singh Gujral",
-        "action": "SELL",
-        "price": 1614.0,
-        "val_cr": 101.52,
+        "date": "23-Dec-2026",
+        "symbol": "JINDRILL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 539.2,
+        "val_cr": 10.38,
         "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "TCI",
-        "client": "Hdfc Mutual Fund",
-        "action": "BUY",
-        "price": 725.0,
-        "val_cr": 36.25,
+        "date": "23-Dec-2026",
+        "symbol": "JINDRILL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 539.31,
+        "val_cr": 10.38,
         "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "TCI",
-        "client": "Hdfc Mutual Fund",
+        "date": "23-Dec-2026",
+        "symbol": "SILLVERTON",
+        "client": "Goldman Sachs Bank Europe Se",
         "action": "SELL",
-        "price": 725.0,
-        "val_cr": 36.14,
+        "price": 71.7,
+        "val_cr": 10.35,
         "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Modern Die Casting Llp",
-        "action": "SELL",
-        "price": 1614.0,
-        "val_cr": 304.56,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Modern Die Casting Llp",
-        "action": "SELL",
-        "price": 1614.0,
-        "val_cr": 304.56,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Krishna Kumar Pant",
-        "action": "SELL",
-        "price": 1614.0,
-        "val_cr": 101.52,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Ranjeet Singh Lonial",
-        "action": "SELL",
-        "price": 1614.0,
-        "val_cr": 101.52,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SYRMA",
-        "client": "Sanjiv Narayan",
-        "action": "SELL",
-        "price": 1614.0,
-        "val_cr": 101.52,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "TONBO",
-        "client": "Qe Securities Llp",
-        "action": "SELL",
-        "price": 1920.56,
-        "val_cr": 87.65,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "TONBO",
-        "client": "Qe Securities Llp",
+        "date": "23-Dec-2026",
+        "symbol": "ATULAUTO",
+        "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 1910.89,
-        "val_cr": 87.25,
-        "is_whale": false
+        "price": 395.6,
+        "val_cr": 8.47,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Microcurves Trading Private Limited",
+        "date": "23-Dec-2026",
+        "symbol": "ATULAUTO",
+        "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 227.52,
-        "val_cr": 85.49,
-        "is_whale": false
+        "price": 395.72,
+        "val_cr": 8.47,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Microcurves Trading Private Limited",
-        "action": "BUY",
-        "price": 227.36,
-        "val_cr": 85.43,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Qe Securities Llp",
+        "date": "23-Dec-2026",
+        "symbol": "RIR",
+        "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 225.94,
-        "val_cr": 79.95,
-        "is_whale": false
+        "price": 131.16,
+        "val_cr": 6.53,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Qe Securities Llp",
+        "date": "23-Dec-2026",
+        "symbol": "RIR",
+        "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 225.92,
-        "val_cr": 78.26,
-        "is_whale": false
+        "price": 131.17,
+        "val_cr": 6.53,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Jump Trading Financial India Private Limited",
+        "date": "23-Dec-2026",
+        "symbol": "IGARASHI",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 359.87,
+        "val_cr": 6.14,
+        "is_whale": true
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "IGARASHI",
+        "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 227.15,
-        "val_cr": 77.77,
-        "is_whale": false
+        "price": 359.99,
+        "val_cr": 6.14,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Jump Trading Financial India Private Limited",
-        "action": "BUY",
-        "price": 226.75,
-        "val_cr": 77.63,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "TONBO",
-        "client": "Microcurves Trading Private Limited",
+        "date": "23-Dec-2026",
+        "symbol": "ZIMLAB",
+        "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 1922.16,
-        "val_cr": 70.45,
-        "is_whale": false
+        "price": 171.72,
+        "val_cr": 4.65,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "TONBO",
-        "client": "Microcurves Trading Private Limited",
+        "date": "23-Dec-2026",
+        "symbol": "ZIMLAB",
+        "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 1920.7,
-        "val_cr": 70.39,
-        "is_whale": false
+        "price": 171.6,
+        "val_cr": 4.65,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "TONBO",
-        "client": "Algocore Trading Llp",
+        "date": "23-Dec-2026",
+        "symbol": "MOMSBELIEF",
+        "client": "Mathisys Quantcap Llp",
         "action": "SELL",
-        "price": 1911.96,
-        "val_cr": 68.2,
-        "is_whale": false
+        "price": 229.07,
+        "val_cr": 2.84,
+        "is_whale": true
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "TONBO",
-        "client": "Algocore Trading Llp",
+        "date": "23-Dec-2026",
+        "symbol": "MOMSBELIEF",
+        "client": "Mathisys Quantcap Llp",
         "action": "BUY",
-        "price": 1911.11,
-        "val_cr": 68.17,
+        "price": 231.88,
+        "val_cr": 2.78,
+        "is_whale": true
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Reliance Industries Limited",
+        "action": "BUY",
+        "price": 22.65,
+        "val_cr": 1779.31,
         "is_whale": false
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Algocore Trading Llp",
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Reliance Industries Limited",
+        "action": "BUY",
+        "price": 22.65,
+        "val_cr": 1779.31,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Rb Mediasoft Private Limited",
         "action": "SELL",
-        "price": 226.44,
-        "val_cr": 66.42,
+        "price": 22.65,
+        "val_cr": 323.23,
         "is_whale": false
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SCI",
-        "client": "Algocore Trading Llp",
-        "action": "BUY",
-        "price": 226.31,
-        "val_cr": 66.38,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SHALPAINTS",
-        "client": "Fieldkraft Trading Private Limited",
-        "action": "BUY",
-        "price": 129.45,
-        "val_cr": 65.3,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SHALPAINTS",
-        "client": "Fieldkraft Trading Private Limited",
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Rb Mediasoft Private Limited",
         "action": "SELL",
-        "price": 127.37,
-        "val_cr": 60.59,
+        "price": 22.65,
+        "val_cr": 323.23,
         "is_whale": false
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "SHALPAINTS",
-        "client": "Hrti Private Limited",
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Adventure Marketing Private Limited",
         "action": "SELL",
-        "price": 129.46,
-        "val_cr": 58.2,
+        "price": 22.65,
+        "val_cr": 302.57,
         "is_whale": false
       },
       {
-        "date": "22-Dec-2026",
-        "symbol": "TONBO",
-        "client": "Hrti Private Limited",
-        "action": "BUY",
-        "price": 1926.89,
-        "val_cr": 55.61,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SHALPAINTS",
-        "client": "Hrti Private Limited",
-        "action": "BUY",
-        "price": 128.58,
-        "val_cr": 52.12,
-        "is_whale": false
-      },
-      {
-        "date": "22-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Hrti Private Limited",
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Colorful Media Private Limited",
         "action": "SELL",
-        "price": 99.51,
-        "val_cr": 46.93,
+        "price": 22.65,
+        "val_cr": 302.57,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Rb Media Holdings Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 302.57,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Watermark Infratech Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 302.57,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Adventure Marketing Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 302.57,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Colorful Media Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 302.57,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Rb Media Holdings Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 302.57,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Watermark Infratech Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 302.57,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Rrb Mediasoft Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 245.79,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "NETWORK18",
+        "client": "Rrb Mediasoft Private Limited",
+        "action": "SELL",
+        "price": 22.65,
+        "val_cr": 245.79,
+        "is_whale": false
+      },
+      {
+        "date": "23-Dec-2026",
+        "symbol": "DALMIASUG",
+        "client": "Dalmia Power Limited",
+        "action": "BUY",
+        "price": 523.9,
+        "val_cr": 174.98,
         "is_whale": false
       }
     ],
