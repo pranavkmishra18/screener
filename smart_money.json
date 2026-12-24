@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T23:25:43.091579+00:00",
+  "updated_utc": "2026-12-24T06:36:02.517084+00:00",
   "us_sector_wind": [],
   "india_sector_wind": [],
   "us_smart_money": {
@@ -1133,8 +1133,8 @@
         "date": "23-Dec-2026",
         "symbol": "RIR",
         "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 131.17,
+        "action": "SELL",
+        "price": 131.16,
         "val_cr": 6.53,
         "is_whale": true
       },
@@ -1142,8 +1142,8 @@
         "date": "23-Dec-2026",
         "symbol": "RIR",
         "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 131.16,
+        "action": "BUY",
+        "price": 131.17,
         "val_cr": 6.53,
         "is_whale": true
       },
@@ -1169,8 +1169,8 @@
         "date": "23-Dec-2026",
         "symbol": "ZIMLAB",
         "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 171.6,
+        "action": "SELL",
+        "price": 171.72,
         "val_cr": 4.65,
         "is_whale": true
       },
@@ -1178,8 +1178,8 @@
         "date": "23-Dec-2026",
         "symbol": "ZIMLAB",
         "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 171.72,
+        "action": "BUY",
+        "price": 171.6,
         "val_cr": 4.65,
         "is_whale": true
       },
