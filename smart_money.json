@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29T07:34:38.941456+00:00",
+  "updated_utc": "2026-12-29T20:19:27.230135+00:00",
   "us_sector_wind": [],
   "india_sector_wind": [],
   "us_smart_money": {
@@ -1052,162 +1052,153 @@
     "fii_dii": [
       {
         "category": "DII",
-        "date": "28-Dec-2026",
-        "buy_cr": 10670.94,
-        "sell_cr": 11112.79,
-        "net_cr": -441.85
+        "date": "29-Dec-2026",
+        "buy_cr": 14085.27,
+        "sell_cr": 16179.36,
+        "net_cr": -2094.09
       },
       {
         "category": "FII/FPI",
-        "date": "28-Dec-2026",
-        "buy_cr": 7639.89,
-        "sell_cr": 6341.95,
-        "net_cr": 1297.94
+        "date": "29-Dec-2026",
+        "buy_cr": 13090.16,
+        "sell_cr": 8359.14,
+        "net_cr": 4731.02
       }
     ],
     "large_deals": [
       {
-        "date": "28-Dec-2026",
-        "symbol": "MKJEWELS",
-        "client": "J4S Financial Solutions Llp",
+        "date": "29-Dec-2026",
+        "symbol": "DALBHARAT",
+        "client": "Sbi Mutual Fund",
         "action": "BUY",
-        "price": 201.79,
-        "val_cr": 18.56,
+        "price": 1353.2,
+        "val_cr": 263.89,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "MKJEWELS",
-        "client": "J4S Financial Solutions Llp",
+        "date": "29-Dec-2026",
+        "symbol": "DALBHARAT",
+        "client": "Sbi Mutual Fund",
         "action": "SELL",
-        "price": 201.77,
-        "val_cr": 18.55,
+        "price": 1353.2,
+        "val_cr": 263.89,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "RIR",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 135.99,
-        "val_cr": 16.9,
-        "is_whale": true
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "RIR",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 136.02,
-        "val_cr": 16.9,
-        "is_whale": true
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "IZMO",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 809.44,
-        "val_cr": 14.14,
-        "is_whale": true
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "IZMO",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 808.83,
-        "val_cr": 14.13,
-        "is_whale": true
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "APPLCONTNR",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 939.06,
-        "val_cr": 9.71,
-        "is_whale": true
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "APPLCONTNR",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 939.7,
-        "val_cr": 9.71,
-        "is_whale": true
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "MKJEWELS",
+        "date": "29-Dec-2026",
+        "symbol": "SKYWAYS",
         "client": "Blitzquant Research Llp",
         "action": "SELL",
-        "price": 205.13,
-        "val_cr": 9.61,
+        "price": 123.19,
+        "val_cr": 21.8,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "MKJEWELS",
+        "date": "29-Dec-2026",
+        "symbol": "SKYWAYS",
         "client": "Blitzquant Research Llp",
         "action": "BUY",
-        "price": 205.04,
-        "val_cr": 9.6,
+        "price": 123.12,
+        "val_cr": 21.79,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "RIR",
-        "client": "J4S Financial Solutions Llp",
+        "date": "29-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "Blitzquant Research Llp",
         "action": "BUY",
-        "price": 135.92,
-        "val_cr": 6.43,
+        "price": 540.0,
+        "val_cr": 20.33,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "RIR",
+        "date": "29-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "Blitzquant Research Llp",
+        "action": "SELL",
+        "price": 540.23,
+        "val_cr": 20.33,
+        "is_whale": true
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "SKYWAYS",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 135.94,
-        "val_cr": 6.43,
+        "price": 121.69,
+        "val_cr": 14.0,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
+        "date": "29-Dec-2026",
+        "symbol": "SKYWAYS",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 121.61,
+        "val_cr": 13.99,
+        "is_whale": true
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 531.92,
+        "val_cr": 12.62,
+        "is_whale": true
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 532.14,
+        "val_cr": 12.62,
+        "is_whale": true
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "MKJEWELS",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 200.62,
+        "val_cr": 6.25,
+        "is_whale": true
+      },
+      {
+        "date": "29-Dec-2026",
         "symbol": "MKJEWELS",
         "client": "J4S Financial Solutions Llp",
         "action": "SELL",
-        "price": 201.9,
-        "val_cr": 5.75,
+        "price": 200.59,
+        "val_cr": 6.25,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "MKJEWELS",
+        "date": "29-Dec-2026",
+        "symbol": "SCPL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 908.96,
+        "val_cr": 5.97,
+        "is_whale": true
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "SCPL",
         "client": "J4S Financial Solutions Llp",
         "action": "BUY",
-        "price": 201.69,
-        "val_cr": 5.74,
+        "price": 906.81,
+        "val_cr": 5.95,
         "is_whale": true
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "VEEFIN",
-        "client": "Ska Asset Solutions Llp",
-        "action": "SELL",
-        "price": 348.87,
-        "val_cr": 4.48,
-        "is_whale": true
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "VEEFIN",
-        "client": "Ska Asset Solutions Llp",
+        "date": "29-Dec-2026",
+        "symbol": "NARMADA",
+        "client": "Vista Axis Vcc-Quant Fund",
         "action": "BUY",
-        "price": 347.74,
-        "val_cr": 4.47,
+        "price": 6.67,
+        "val_cr": 0.47,
         "is_whale": true
       },
       {
@@ -1247,39 +1238,21 @@
         "is_whale": false
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "INOXWIND",
-        "client": "Graviton Research Capital Llp",
+        "date": "29-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "Microcurves Trading Private Limited",
         "action": "SELL",
-        "price": 55.11,
-        "val_cr": 64.6,
+        "price": 537.57,
+        "val_cr": 63.44,
         "is_whale": false
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "INOXWIND",
-        "client": "Graviton Research Capital Llp",
+        "date": "29-Dec-2026",
+        "symbol": "BAJAJHCARE",
+        "client": "Microcurves Trading Private Limited",
         "action": "BUY",
-        "price": 55.09,
-        "val_cr": 64.57,
-        "is_whale": false
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "OLECTRA",
-        "client": "Qe Securities Llp",
-        "action": "BUY",
-        "price": 1025.19,
-        "val_cr": 59.16,
-        "is_whale": false
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "OLECTRA",
-        "client": "Qe Securities Llp",
-        "action": "SELL",
-        "price": 1027.49,
-        "val_cr": 57.55,
+        "price": 537.28,
+        "val_cr": 63.4,
         "is_whale": false
       },
       {
@@ -1301,39 +1274,66 @@
         "is_whale": false
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "OLECTRA",
-        "client": "Jump Trading Financial India Private Limited",
-        "action": "SELL",
-        "price": 1029.79,
-        "val_cr": 52.23,
-        "is_whale": false
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "OLECTRA",
-        "client": "Jump Trading Financial India Private Limited",
-        "action": "BUY",
-        "price": 1026.51,
-        "val_cr": 52.06,
-        "is_whale": false
-      },
-      {
-        "date": "28-Dec-2026",
-        "symbol": "OLECTRA",
+        "date": "29-Dec-2026",
+        "symbol": "SKYWAYS",
         "client": "Microcurves Trading Private Limited",
         "action": "SELL",
-        "price": 1030.36,
-        "val_cr": 49.0,
+        "price": 122.88,
+        "val_cr": 45.59,
         "is_whale": false
       },
       {
-        "date": "28-Dec-2026",
-        "symbol": "OLECTRA",
+        "date": "29-Dec-2026",
+        "symbol": "SKYWAYS",
         "client": "Microcurves Trading Private Limited",
         "action": "BUY",
-        "price": 1030.2,
-        "val_cr": 48.99,
+        "price": 122.78,
+        "val_cr": 45.55,
+        "is_whale": false
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "SYNCOMF",
+        "client": "Microcurves Trading Private Limited",
+        "action": "SELL",
+        "price": 31.86,
+        "val_cr": 43.23,
+        "is_whale": false
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "SYNCOMF",
+        "client": "Microcurves Trading Private Limited",
+        "action": "BUY",
+        "price": 31.82,
+        "val_cr": 43.17,
+        "is_whale": false
+      },
+      {
+        "date": "29-Dec-2026",
+        "symbol": "SHALPAINTS",
+        "client": "Fieldkraft Trading Private Limited",
+        "action": "SELL",
+        "price": 127.07,
+        "val_cr": 42.24,
+        "is_whale": false
+      },
+      {
+        "date": "24-Dec-2026",
+        "symbol": "RELIANCE",
+        "client": "Valiant Capital Master Fund L P",
+        "action": "BUY",
+        "price": 1225.2,
+        "val_cr": 41.37,
+        "is_whale": false
+      },
+      {
+        "date": "24-Dec-2026",
+        "symbol": "RELIANCE",
+        "client": "Valiant Mauritius Partners Limited",
+        "action": "SELL",
+        "price": 1225.2,
+        "val_cr": 41.37,
         "is_whale": false
       }
     ],
