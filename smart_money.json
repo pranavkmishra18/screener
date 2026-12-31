@@ -1,7 +1,169 @@
 {
-  "updated_utc": "2026-12-30T23:34:41.430150+00:00",
-  "us_sector_wind": [],
-  "india_sector_wind": [],
+  "updated_utc": "2026-12-31T07:06:15.657507+00:00",
+  "us_sector_wind": [
+    {
+      "symbol": "XLC",
+      "sector": "Comm. Services",
+      "ret_1m": 5.14,
+      "ret_3m": 3.52,
+      "rel_vs_bench": 5.26,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLRE",
+      "sector": "Real Estate",
+      "ret_1m": 2.36,
+      "ret_3m": 9.32,
+      "rel_vs_bench": 2.49,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLK",
+      "sector": "Technology",
+      "ret_1m": 2.26,
+      "ret_3m": -15.45,
+      "rel_vs_bench": 2.38,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "XLE",
+      "sector": "Energy",
+      "ret_1m": 1.4,
+      "ret_3m": 2.58,
+      "rel_vs_bench": 1.52,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLI",
+      "sector": "Industrials",
+      "ret_1m": 0.89,
+      "ret_3m": 0.88,
+      "rel_vs_bench": 1.02,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLU",
+      "sector": "Utilities",
+      "ret_1m": -0.47,
+      "ret_3m": 9.92,
+      "rel_vs_bench": -0.35,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLV",
+      "sector": "Healthcare",
+      "ret_1m": -1.02,
+      "ret_3m": 7.72,
+      "rel_vs_bench": -0.89,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLY",
+      "sector": "Consumer Disc.",
+      "ret_1m": -1.94,
+      "ret_3m": 8.37,
+      "rel_vs_bench": -1.82,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "XLF",
+      "sector": "Financials",
+      "ret_1m": -2.15,
+      "ret_3m": 4.21,
+      "rel_vs_bench": -2.03,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "XLP",
+      "sector": "Consumer Staples",
+      "ret_1m": -2.43,
+      "ret_3m": 10.41,
+      "rel_vs_bench": -2.31,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "XLB",
+      "sector": "Materials",
+      "ret_1m": -4.44,
+      "ret_3m": 1.72,
+      "rel_vs_bench": -4.32,
+      "stance": "BEARISH"
+    }
+  ],
+  "india_sector_wind": [
+    {
+      "symbol": "^CNXPHARMA",
+      "sector": "Pharma",
+      "ret_1m": 4.33,
+      "ret_3m": 15.41,
+      "rel_vs_bench": 7.52,
+      "stance": "BULLISH"
+    },
+    {
+      "symbol": "^CNXAUTO",
+      "sector": "Auto",
+      "ret_1m": -1.6,
+      "ret_3m": 4.54,
+      "rel_vs_bench": 1.6,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^NSEBANK",
+      "sector": "Banking",
+      "ret_1m": -2.81,
+      "ret_3m": 14.49,
+      "rel_vs_bench": 0.38,
+      "stance": "NEUTRAL"
+    },
+    {
+      "symbol": "^CNXIT",
+      "sector": "IT",
+      "ret_1m": -4.51,
+      "ret_3m": 13.19,
+      "rel_vs_bench": -1.32,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXENERGY",
+      "sector": "Energy",
+      "ret_1m": -4.87,
+      "ret_3m": -2.89,
+      "rel_vs_bench": -1.68,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXINFRA",
+      "sector": "Infra",
+      "ret_1m": -5.21,
+      "ret_3m": 3.22,
+      "rel_vs_bench": -2.02,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "sector": "FMCG",
+      "ret_1m": -5.24,
+      "ret_3m": 3.89,
+      "rel_vs_bench": -2.05,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXMETAL",
+      "sector": "Metals",
+      "ret_1m": -5.53,
+      "ret_3m": -12.43,
+      "rel_vs_bench": -2.34,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXREALTY",
+      "sector": "Realty",
+      "ret_1m": -5.95,
+      "ret_3m": 7.06,
+      "rel_vs_bench": -2.76,
+      "stance": "BEARISH"
+    }
+  ],
   "us_smart_money": {
     "funds": [
       {
