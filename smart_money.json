@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T07:29:47.865708+00:00",
+  "updated_utc": "2027-01-01T20:17:37.906141+00:00",
   "us_sector_wind": [
     {
       "symbol": "XLC",
@@ -94,73 +94,73 @@
     {
       "symbol": "^CNXPHARMA",
       "sector": "Pharma",
-      "ret_1m": 5.27,
-      "ret_3m": 15.74,
-      "rel_vs_bench": 6.67,
+      "ret_1m": 5.7,
+      "ret_3m": 16.92,
+      "rel_vs_bench": 7.95,
       "stance": "BULLISH"
     },
     {
       "symbol": "^CNXAUTO",
       "sector": "Auto",
-      "ret_1m": 0.73,
-      "ret_3m": 8.53,
-      "rel_vs_bench": 2.12,
+      "ret_1m": -0.17,
+      "ret_3m": 6.05,
+      "rel_vs_bench": 2.08,
       "stance": "NEUTRAL"
     },
     {
       "symbol": "^NSEBANK",
       "sector": "Banking",
-      "ret_1m": -1.41,
-      "ret_3m": 15.9,
-      "rel_vs_bench": -0.02,
-      "stance": "NEUTRAL"
-    },
-    {
-      "symbol": "^CNXIT",
-      "sector": "IT",
-      "ret_1m": -1.79,
-      "ret_3m": 15.52,
-      "rel_vs_bench": -0.4,
+      "ret_1m": -1.88,
+      "ret_3m": 15.58,
+      "rel_vs_bench": 0.37,
       "stance": "NEUTRAL"
     },
     {
       "symbol": "^CNXREALTY",
       "sector": "Realty",
-      "ret_1m": -2.91,
-      "ret_3m": 11.63,
-      "rel_vs_bench": -1.51,
+      "ret_1m": -3.52,
+      "ret_3m": 9.83,
+      "rel_vs_bench": -1.26,
       "stance": "BEARISH"
     },
     {
-      "symbol": "^CNXFMCG",
-      "sector": "FMCG",
-      "ret_1m": -3.12,
-      "ret_3m": 5.78,
-      "rel_vs_bench": -1.73,
-      "stance": "BEARISH"
-    },
-    {
-      "symbol": "^CNXINFRA",
-      "sector": "Infra",
-      "ret_1m": -3.28,
-      "ret_3m": 4.58,
-      "rel_vs_bench": -1.88,
+      "symbol": "^CNXIT",
+      "sector": "IT",
+      "ret_1m": -3.59,
+      "ret_3m": 14.28,
+      "rel_vs_bench": -1.34,
       "stance": "BEARISH"
     },
     {
       "symbol": "^CNXENERGY",
       "sector": "Energy",
-      "ret_1m": -3.39,
-      "ret_3m": -1.74,
-      "rel_vs_bench": -2.0,
+      "ret_1m": -3.71,
+      "ret_3m": -1.71,
+      "rel_vs_bench": -1.46,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXINFRA",
+      "sector": "Infra",
+      "ret_1m": -4.17,
+      "ret_3m": 4.35,
+      "rel_vs_bench": -1.92,
+      "stance": "BEARISH"
+    },
+    {
+      "symbol": "^CNXFMCG",
+      "sector": "FMCG",
+      "ret_1m": -4.88,
+      "ret_3m": 4.29,
+      "rel_vs_bench": -2.63,
       "stance": "BEARISH"
     },
     {
       "symbol": "^CNXMETAL",
       "sector": "Metals",
-      "ret_1m": -5.51,
-      "ret_3m": -13.22,
-      "rel_vs_bench": -4.11,
+      "ret_1m": -5.18,
+      "ret_3m": -12.11,
+      "rel_vs_bench": -2.93,
       "stance": "BEARISH"
     }
   ],
@@ -1211,294 +1211,8 @@
     ]
   },
   "india_smart_money": {
-    "fii_dii": [
-      {
-        "category": "DII",
-        "date": "31-Dec-2026",
-        "buy_cr": 14878.33,
-        "sell_cr": 13595.83,
-        "net_cr": 1282.5
-      },
-      {
-        "category": "FII/FPI",
-        "date": "31-Dec-2026",
-        "buy_cr": 8812.41,
-        "sell_cr": 7319.79,
-        "net_cr": 1492.62
-      }
-    ],
-    "large_deals": [
-      {
-        "date": "31-Dec-2026",
-        "symbol": "DIVISLAB",
-        "client": "Societe Generale",
-        "action": "BUY",
-        "price": 12575.47,
-        "val_cr": 81.74,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "DIVISLAB",
-        "client": "Morgan Stanley Asia Singapore Pte",
-        "action": "SELL",
-        "price": 12575.47,
-        "val_cr": 81.74,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHADOWFAX",
-        "client": "Axis Max Life Insurance Limited",
-        "action": "BUY",
-        "price": 325.05,
-        "val_cr": 25.03,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "IKIO",
-        "client": "Blitzquant Research Llp",
-        "action": "SELL",
-        "price": 177.73,
-        "val_cr": 15.47,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "IKIO",
-        "client": "Blitzquant Research Llp",
-        "action": "BUY",
-        "price": 177.64,
-        "val_cr": 15.46,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "UJINPHARMA",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 189.94,
-        "val_cr": 11.77,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "UJINPHARMA",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 189.99,
-        "val_cr": 11.77,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "IKIO",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 174.81,
-        "val_cr": 11.63,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "IKIO",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 174.62,
-        "val_cr": 11.61,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "TIRUMALCHM",
-        "client": "J4S Financial Solutions Llp",
-        "action": "SELL",
-        "price": 106.94,
-        "val_cr": 7.87,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "TIRUMALCHM",
-        "client": "J4S Financial Solutions Llp",
-        "action": "BUY",
-        "price": 106.85,
-        "val_cr": 7.86,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "UJINPHARMA",
-        "client": "Mathisys Quantcap Llp",
-        "action": "SELL",
-        "price": 190.22,
-        "val_cr": 7.34,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "UJINPHARMA",
-        "client": "Mathisys Quantcap Llp",
-        "action": "BUY",
-        "price": 189.47,
-        "val_cr": 7.31,
-        "is_whale": true
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "JSLL",
-        "client": "Microcurves Trading Private Limited",
-        "action": "SELL",
-        "price": 250.47,
-        "val_cr": 63.27,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "JSLL",
-        "client": "Microcurves Trading Private Limited",
-        "action": "BUY",
-        "price": 250.32,
-        "val_cr": 63.24,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "KLBRENG-B",
-        "client": "Carnelian Asset Management & Advisors Private Limited A/C Carnelian Bespoke Portfolio",
-        "action": "BUY",
-        "price": 401.67,
-        "val_cr": 61.98,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHADOWFAX",
-        "client": "Abhishek Bansal",
-        "action": "SELL",
-        "price": 325.05,
-        "val_cr": 52.01,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Plutus Wealth Management Llp",
-        "action": "SELL",
-        "price": 101.85,
-        "val_cr": 38.71,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Plutus Wealth Management Llp",
-        "action": "BUY",
-        "price": 101.8,
-        "val_cr": 38.69,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Microcurves Trading Private Limited",
-        "action": "SELL",
-        "price": 102.18,
-        "val_cr": 37.89,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Microcurves Trading Private Limited",
-        "action": "BUY",
-        "price": 102.11,
-        "val_cr": 37.86,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "DBL",
-        "client": "Microcurves Trading Private Limited",
-        "action": "SELL",
-        "price": 385.26,
-        "val_cr": 34.99,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "DBL",
-        "client": "Microcurves Trading Private Limited",
-        "action": "BUY",
-        "price": 384.9,
-        "val_cr": 34.96,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "TFCILTD",
-        "client": "Multiplier Share And Stock Advisors Private Limited",
-        "action": "BUY",
-        "price": 121.05,
-        "val_cr": 34.66,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Hrti Private Limited",
-        "action": "BUY",
-        "price": 101.09,
-        "val_cr": 33.39,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Hrti Private Limited",
-        "action": "SELL",
-        "price": 100.74,
-        "val_cr": 32.5,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "AEROPLANE",
-        "client": "Sspl Securities Private Limited",
-        "action": "BUY",
-        "price": 192.18,
-        "val_cr": 30.75,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Qe Securities Llp",
-        "action": "SELL",
-        "price": 100.9,
-        "val_cr": 30.12,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "JSLL",
-        "client": "Qe Securities Llp",
-        "action": "SELL",
-        "price": 248.9,
-        "val_cr": 29.54,
-        "is_whale": false
-      },
-      {
-        "date": "31-Dec-2026",
-        "symbol": "SHUKRAMED",
-        "client": "Qe Securities Llp",
-        "action": "BUY",
-        "price": 101.25,
-        "val_cr": 29.34,
-        "is_whale": false
-      }
-    ],
-    "status": "ok"
+    "fii_dii": [],
+    "large_deals": [],
+    "status": "NSE HTTP 403 (cloud IP throttled)"
   }
 }
