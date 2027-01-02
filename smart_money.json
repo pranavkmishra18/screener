@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T20:17:37.906141+00:00",
+  "updated_utc": "2027-01-02T06:57:34.769522+00:00",
   "us_sector_wind": [
     {
       "symbol": "XLC",
@@ -96,7 +96,7 @@
       "sector": "Pharma",
       "ret_1m": 5.7,
       "ret_3m": 16.92,
-      "rel_vs_bench": 7.95,
+      "rel_vs_bench": 7.23,
       "stance": "BULLISH"
     },
     {
@@ -104,7 +104,7 @@
       "sector": "Auto",
       "ret_1m": -0.17,
       "ret_3m": 6.05,
-      "rel_vs_bench": 2.08,
+      "rel_vs_bench": 1.36,
       "stance": "NEUTRAL"
     },
     {
@@ -112,7 +112,7 @@
       "sector": "Banking",
       "ret_1m": -1.88,
       "ret_3m": 15.58,
-      "rel_vs_bench": 0.37,
+      "rel_vs_bench": -0.35,
       "stance": "NEUTRAL"
     },
     {
@@ -120,7 +120,7 @@
       "sector": "Realty",
       "ret_1m": -3.52,
       "ret_3m": 9.83,
-      "rel_vs_bench": -1.26,
+      "rel_vs_bench": -1.98,
       "stance": "BEARISH"
     },
     {
@@ -128,7 +128,7 @@
       "sector": "IT",
       "ret_1m": -3.59,
       "ret_3m": 14.28,
-      "rel_vs_bench": -1.34,
+      "rel_vs_bench": -2.06,
       "stance": "BEARISH"
     },
     {
@@ -136,7 +136,7 @@
       "sector": "Energy",
       "ret_1m": -3.71,
       "ret_3m": -1.71,
-      "rel_vs_bench": -1.46,
+      "rel_vs_bench": -2.18,
       "stance": "BEARISH"
     },
     {
@@ -144,7 +144,7 @@
       "sector": "Infra",
       "ret_1m": -4.17,
       "ret_3m": 4.35,
-      "rel_vs_bench": -1.92,
+      "rel_vs_bench": -2.63,
       "stance": "BEARISH"
     },
     {
@@ -152,7 +152,7 @@
       "sector": "FMCG",
       "ret_1m": -4.88,
       "ret_3m": 4.29,
-      "rel_vs_bench": -2.63,
+      "rel_vs_bench": -3.34,
       "stance": "BEARISH"
     },
     {
@@ -160,7 +160,7 @@
       "sector": "Metals",
       "ret_1m": -5.18,
       "ret_3m": -12.11,
-      "rel_vs_bench": -2.93,
+      "rel_vs_bench": -3.64,
       "stance": "BEARISH"
     }
   ],
@@ -1211,8 +1211,294 @@
     ]
   },
   "india_smart_money": {
-    "fii_dii": [],
-    "large_deals": [],
-    "status": "NSE HTTP 403 (cloud IP throttled)"
+    "fii_dii": [
+      {
+        "category": "DII",
+        "date": "01-Jan-2027",
+        "buy_cr": 9280.52,
+        "sell_cr": 10496.13,
+        "net_cr": -1215.61
+      },
+      {
+        "category": "FII/FPI",
+        "date": "01-Jan-2027",
+        "buy_cr": 1312.25,
+        "sell_cr": 1995.9,
+        "net_cr": -683.65
+      }
+    ],
+    "large_deals": [
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "Blitzquant Research Llp",
+        "action": "SELL",
+        "price": 211.1,
+        "val_cr": 55.31,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "Blitzquant Research Llp",
+        "action": "BUY",
+        "price": 211.01,
+        "val_cr": 55.28,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "AONESTEELS",
+        "client": "Hdfc Mutual Fund",
+        "action": "BUY",
+        "price": 322.45,
+        "val_cr": 32.24,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 209.23,
+        "val_cr": 18.7,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 209.03,
+        "val_cr": 18.68,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "BAJEL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 140.23,
+        "val_cr": 18.5,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "BAJEL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 140.18,
+        "val_cr": 18.49,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "Mathisys Quantcap Llp",
+        "action": "BUY",
+        "price": 211.3,
+        "val_cr": 15.35,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "Mathisys Quantcap Llp",
+        "action": "SELL",
+        "price": 211.29,
+        "val_cr": 15.0,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 212.75,
+        "val_cr": 13.99,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "UJINPHARMA",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 212.58,
+        "val_cr": 13.98,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "ADROITIND",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 171.47,
+        "val_cr": 9.75,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "ADROITIND",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 171.3,
+        "val_cr": 9.75,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "BAJEL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 140.58,
+        "val_cr": 9.5,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "BAJEL",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 140.5,
+        "val_cr": 9.5,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "ADROITIND",
+        "client": "J4S Financial Solutions Llp",
+        "action": "SELL",
+        "price": 171.06,
+        "val_cr": 5.43,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "ADROITIND",
+        "client": "J4S Financial Solutions Llp",
+        "action": "BUY",
+        "price": 170.92,
+        "val_cr": 5.42,
+        "is_whale": true
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "BLUESTONE",
+        "client": "Mih Investments One B.V.",
+        "action": "SELL",
+        "price": 760.0,
+        "val_cr": 462.11,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "BLUESTONE",
+        "client": "Mih Investments One B.V.",
+        "action": "SELL",
+        "price": 760.0,
+        "val_cr": 462.11,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "CUPID",
+        "client": "Jump Trading Financial India Private Limited",
+        "action": "SELL",
+        "price": 212.71,
+        "val_cr": 250.06,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "CUPID",
+        "client": "Jump Trading Financial India Private Limited",
+        "action": "BUY",
+        "price": 212.01,
+        "val_cr": 243.5,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "CUPID",
+        "client": "Irage Broking Services Llp",
+        "action": "SELL",
+        "price": 211.03,
+        "val_cr": 172.07,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "CUPID",
+        "client": "Irage Broking Services Llp",
+        "action": "BUY",
+        "price": 212.67,
+        "val_cr": 169.18,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "CUPID",
+        "client": "Hrti Private Limited",
+        "action": "BUY",
+        "price": 219.83,
+        "val_cr": 166.35,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "CUPID",
+        "client": "Hrti Private Limited",
+        "action": "SELL",
+        "price": 220.71,
+        "val_cr": 154.98,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "PATANJALI",
+        "client": "Graviton Research Capital Llp",
+        "action": "SELL",
+        "price": 253.85,
+        "val_cr": 152.91,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "PATANJALI",
+        "client": "Graviton Research Capital Llp",
+        "action": "BUY",
+        "price": 253.9,
+        "val_cr": 152.1,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "STYLEBAAZA",
+        "client": "L7 Hitech Private Limited",
+        "action": "BUY",
+        "price": 436.96,
+        "val_cr": 131.83,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "SHREEJISPG",
+        "client": "Xl Energy Limited",
+        "action": "BUY",
+        "price": 662.67,
+        "val_cr": 119.61,
+        "is_whale": false
+      },
+      {
+        "date": "01-Jan-2027",
+        "symbol": "BLUESTONE",
+        "client": "Franklin Templeton Mutual Fund",
+        "action": "BUY",
+        "price": 760.0,
+        "val_cr": 98.8,
+        "is_whale": false
+      }
+    ],
+    "status": "ok"
   }
 }
